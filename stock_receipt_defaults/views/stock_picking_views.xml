@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+  <record id="view_picking_form_propagate_ctx" model="ir.ui.view">
+    <field name="name">stock.picking.form.propagate.context</field>
+    <field name="model">stock.picking</field>
+    <field name="inherit_id" ref="stock.view_picking_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//field[@name='move_ids_without_package']" position="attributes">
+        <attribute name="context">
+          {
+            'default_company_id': company_id,
+            'default_date': scheduled_date,
+            'default_date_deadline': date_deadline,
+            'picking_type_code': picking_type_code,
+            'default_picking_id': id,
+            'form_view_ref': 'stock.view_stock_move_operations',
+            'address_in_id': partner_id,
+            'default_picking_type_id': picking_type_id,
+            'default_location_id': location_id,
+            'default_location_dest_id': location_dest_id,
+            'default_partner_id': partner_id,
+            'default_reuse_origin': mnk_origin,
+            'default_reuse_partner': partner_id,
+        }
+        </attribute>
+      </xpath>
+
+      <xpath expr="//field[@name='product_id']" position="attributes">
+        <attribute name="context">
+            {
+                'default_detailed_type': 'product',
+                'default_reuse_origin': parent.mnk_origin,
+                'default_reuse_partner': parent.partner_id,
+            }
+        </attribute>
+      </xpath>
+    </field>
+  </record>
+</odoo>

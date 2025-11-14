@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+reuse_product.access_waste_typology,access_waste_typology,reuse_product.model_waste_typology,base.group_user,1,1,1,1
+reuse_product.access_family,access_family,reuse_product.model_family,base.group_user,1,1,1,1

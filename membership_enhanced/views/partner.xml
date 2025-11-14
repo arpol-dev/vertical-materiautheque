@@ -1,0 +1,12 @@
+<odoo>
+    <record model="ir.ui.view" id="view_res_partner_member_filter">
+        <field name="name">res.partner.select.enhanced</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="membership.view_res_partner_member_filter"/>
+        <field name="arch" type="xml">
+            <field name="category_id" position="after">
+                <filter name="member_from_today" string="Membre depuis aujourd'hui" domain="[('membership_start', '=', context_today().strftime('%Y-%m-%d'))]"/>
+            </field>
+        </field>
+    </record>
+</odoo>

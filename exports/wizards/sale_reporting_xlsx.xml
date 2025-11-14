@@ -1,0 +1,43 @@
+<odoo>
+    <record id="view_sale_reporting_xlsx_form" model="ir.ui.view">
+        <field name="name">sale.reporting.xlsx.form</field>
+        <field name="model">sale.reporting.xlsx</field>
+        <field name="arch" type="xml">
+            <form string="Export des ventes">
+                <h1>Export des ventes (Eco-organisme)</h1>
+                <p>
+                    Define the périod of the export from <field name="start_date"/> to <field name="end_date"/>
+                </p>
+                <group>
+                    <button
+                        string="Export"
+                        type="object"
+                        name="export_reporting_xlsx"
+                        class="btn-primary"
+                        />
+                </group>
+            </form>
+        </field>
+    </record>
+
+    <record model="ir.actions.act_window" id="act_open_sale_reporting_xlsx_view">
+        <field name="name">Export des ventes (Eco-organisme)</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">sale.reporting.xlsx</field>
+        <field name="view_mode">form</field>
+        <field name="domain">[]</field>
+        <field name="context">{}</field>
+    </record>
+
+    <record model="ir.actions.act_window.view" id="act_open_sale_reporting_xlsx_view_form">
+        <field name="act_window_id" ref="act_open_sale_reporting_xlsx_view"/>
+        <field name="sequence" eval="10"/>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="view_sale_reporting_xlsx_form"/>
+    </record>
+
+    <menuitem id="menu_sale_reporting_xlsx"
+        parent="export_reporting_menu"
+        sequence="20"
+        action="act_open_sale_reporting_xlsx_view"/>
+</odoo>

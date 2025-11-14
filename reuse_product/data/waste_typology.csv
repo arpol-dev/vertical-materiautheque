@@ -1,0 +1,69 @@
+id,name
+reuse_product.waste_typology_beton,Béton
+reuse_product.waste_typology_briques,Briques
+reuse_product.waste_typology_tuile-ceramique,Tuile & Ceramique
+reuse_product.waste_typology_melanges-de-beton-tuiles-et-ceramique-sans-substances-dangereuses,Melanges de beton tuiles et ceramique sans substances dangereuses
+reuse_product.waste_typology_verre-sans-cadre-ou-montant-de-fenetres,Verre sans cadre ou montant de fenetres
+reuse_product.waste_typology_melange-bitumineux-ne-contenant-pas-de-goudron,Melange bitumineux ne contenant pas de goudron
+reuse_product.waste_typology_terres-et-cailloux-sans-substance-dangereuse,Terres et cailloux sans substance dangereuse
+reuse_product.waste_typology_terres-et-pierres,Terres et pierres
+reuse_product.waste_typology_dechets-de-materiaux-a-base-de-fibre-et-de-verre,Dechets de matériaux à base de fibre et de verre
+reuse_product.waste_typology_emballage-en-verre,Emballage en verre
+reuse_product.waste_typology_verres-tries,Verres (triés)
+reuse_product.waste_typology_autre-di-non-present-dans-la-liste,Autre DI non présent dans la liste
+reuse_product.waste_typology_platre-plaques-et-carreaux,Plâtre - Plaques et carreaux
+reuse_product.waste_typology_platre-enduits-et-supports-inertes,Plâtre - Enduits et supports inertes
+reuse_product.waste_typology_bois-a,Bois A
+reuse_product.waste_typology_bois-b-br1,Bois B : BR1
+reuse_product.waste_typology_bois-b-br2,Bois B : BR2
+reuse_product.waste_typology_cuivre,Cuivre
+reuse_product.waste_typology_aluminium,Aluminium
+reuse_product.waste_typology_metaux-ferreux,Métaux Ferreux
+reuse_product.waste_typology_zinc,Zinc
+reuse_product.waste_typology_autre-metal-non-ferreux,Autre métal non ferreux
+reuse_product.waste_typology_pp-polypropylene,PP - polypropylène
+reuse_product.waste_typology_pe-polyethylene,PE - polyéthylène
+reuse_product.waste_typology_pvc-polychlorure-de-vinyle,PVC - polychlorure de vinyle
+reuse_product.waste_typology_ps-polystyrene,PS - polystyrène
+reuse_product.waste_typology_pse-polystyrene-expanse,PSE - polystyrène expansé
+reuse_product.waste_typology_xps-polystyrene-extrude,XPS - polystyrène extrudé
+reuse_product.waste_typology_polyurethane,Polyuréthane
+reuse_product.waste_typology_autre-plastiques,Autre plastiques
+reuse_product.waste_typology_laines-minerales-de-verre,Laines minérales de verre
+reuse_product.waste_typology_laines-minerales-de-roche,Laines minérales de roche
+reuse_product.waste_typology_isolants-biosources,Isolants biosourcés
+reuse_product.waste_typology_autres-materiaux-isolants,Autres matériaux isolants
+reuse_product.waste_typology_moquette,Moquette
+reuse_product.waste_typology_linoleum,Linoléum
+reuse_product.waste_typology_parquet,Parquet
+reuse_product.waste_typology_autre-revetement-de-sol,Autre revêtement de sol
+reuse_product.waste_typology_rvtmnt-d-etancheite-bitumineux,Rvtmnt d'étanchéité - bitumineux
+reuse_product.waste_typology_rvtmnt-d-etancheite-synthetique,Rvtmnt d'étanchéité - synthétique
+reuse_product.waste_typology_staff,Staff
+reuse_product.waste_typology_stuc-et-plaques-de-gypse-cellulose, stuc et plaques de gypse cellulose
+reuse_product.waste_typology_panneaux-sandwich,Panneaux sandwich
+reuse_product.waste_typology_complexes-platre-isolant,Complexes plâtre + isolant
+reuse_product.waste_typology_autres-complexes,Autres complexes
+reuse_product.waste_typology_fenetres-et-autres-ouvertures-vitrees,Fenêtres et autres ouvertures vitrées
+reuse_product.waste_typology_melange-de-dnd-listes-ci-dessus,Mélange de DND listés ci dessus
+reuse_product.waste_typology_vegetaux,Végétaux
+reuse_product.waste_typology_terre-vegetale,Terre végétale
+reuse_product.waste_typology_divers-autres,Divers autres
+reuse_product.waste_typology_equipements-sanitaires,Équipements sanitaires
+reuse_product.waste_typology_genie-climatique,Génie climatique
+reuse_product.waste_typology_equipements-de-chauffage-climatisation-ou-frigorifiques-contenant-des-fluides-frigorigenes-dangereux,Équipements de chauffage climatisation ou frigorifiques contenant des fluides frigorigènes dangereux
+reuse_product.waste_typology_materiel-industriel-ou-mobilier,Matériel industriel ou mobilier
+reuse_product.waste_typology_conduits-de-fluide-et-canalisations,Conduits de fluide et canalisations
+reuse_product.waste_typology_cables,Câbles
+reuse_product.waste_typology_equipement-divers,Équipement divers
+reuse_product.waste_typology_luminaires,Luminaires
+reuse_product.waste_typology_electromenager,Electroménager
+reuse_product.waste_typology_autre-deee-dangereux,Autre DEEE dangereux
+reuse_product.waste_typology_autre-deee-non-dangereux,Autre DEEE non dangereux
+reuse_product.waste_typology_amiante,Amiante
+reuse_product.waste_typology_enrobes-a-chaud-contenant-du-goudron,Enrobés à chaud contenant du goudron
+reuse_product.waste_typology_revetements-detancheite-contenant-du-goudron,Revêtements d’étanchéité contenant du goudron
+reuse_product.waste_typology_peinture-contenant-des-substances-dangereuses,Peinture contenant des substances dangereuses
+reuse_product.waste_typology_bois-c,Bois C
+reuse_product.waste_typology_terres-contenant-des-substances-dangereuses,Terres contenant des substances dangereuses
+reuse_product.waste_typology_autre-dechets-dangereux,Autre déchets dangereux

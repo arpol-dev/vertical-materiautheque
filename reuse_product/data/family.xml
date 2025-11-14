@@ -1,0 +1,3242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+
+        <record id="family_familles-rep-pmcb" model="family">
+            <field name="name">familles REP PMCB</field>
+        </record>
+
+        <record id="family_a-beton-et-de-mortier-ou-concourant-a-leur-preparation" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">A) Béton et de mortier ou concourant à leur préparation</field>
+        </record>
+
+        <record id="family_b-chaux" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">B) Chaux</field>
+        </record>
+
+        <record id="family_c-pierre-types-calcaire-granit-gres-et-laves" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">C) Pierre types calcaire, granit, grès et laves</field>
+        </record>
+
+        <record id="family_d-terre-cuite-ou-crue" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">D) Terre cuite ou crue</field>
+        </record>
+
+        <record id="family_e-ardoise" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">E) Ardoise</field>
+        </record>
+
+        <record id="family_f-melange-bitumineux-ou-concourant-a-la-preparation-de-melange-bitumineux-a-lexclusion-des-membranes-bitumineuses" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">F) Mélange bitumineux ou concourant à la préparation de mélange bitumineux, à l’exclusion des membranes bitumineuses</field>
+        </record>
+
+        <record id="family_g-granulat-hormis-ceux-indiques-au-a-et-au-d" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">G) Granulat, hormis ceux indiqués au a) et au d)</field>
+        </record>
+
+        <record id="family_h-ceramique" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">H) Céramique</field>
+        </record>
+
+        <record id="family_i-produits-et-materiaux-de-construction-dorigine-minerale-non-cites-dans-une-autre-famille-de-cette-categorie" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">I) Produits et matériaux de construction d’origine minérale non cités dans une autre famille de cette catégorie</field>
+        </record>
+
+        <record id="family_a-produits-et-materiaux-de-construction-constitues-majoritairement-en-masse-de-metal-hormis-ceux-indiques-au-d" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">a) Produits et matériaux de construction constitués majoritairement en masse de métal, hormis ceux indiqués au d)</field>
+        </record>
+
+        <record id="family_b-produits-et-materiaux-de-construction-constitues-majoritairement-en-masse-de-bois-hormis-ceux-indiques-au-d" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">b) Produits et matériaux de construction constitués majoritairement en masse de bois, hormis ceux indiqués au d)</field>
+        </record>
+
+        <record id="family_c-mortiers-enduits-peintures-vernis-resines-produits-de-preparation-et-de-mise-en-oeuvre-y-compris-leur-contenant-autres-que-ceux-mentionnes-au-7deg-de-larticle-l-541-10-1" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">c) Mortiers, enduits, peintures, vernis, résines, produits de préparation et de mise en oeuvre, y compris leur contenant, autres que ceux mentionnés au 7° de l’article L. 541-10-1</field>
+        </record>
+
+        <record id="family_d-menuiseries-comportant-du-verre-parois-vitrees-et-produits-de-construction-connexes" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">d) Menuiseries comportant du verre, parois vitrées et produits de construction connexes</field>
+        </record>
+
+        <record id="family_e-produits-et-materiaux-de-construction-a-base-de-platre-hormis-ceux-mentionnes-au-c" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">e) Produits et matériaux de construction à base de plâtre hormis ceux mentionnés au c)</field>
+        </record>
+
+        <record id="family_f-produits-et-materiaux-de-construction-constitues-majoritairement-en-masse-de-plastique" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">f) Produits et matériaux de construction constitués majoritairement en masse de plastique</field>
+        </record>
+
+        <record id="family_g-produits-et-materiaux-de-construction-a-base-de-membranes-bitumineuses" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">g) Produits et matériaux de construction à base de membranes bitumineuses</field>
+        </record>
+
+        <record id="family_h-produits-et-materiaux-de-construction-a-base-de-laine-de-verre" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">h) Produits et matériaux de construction à base de laine de verre</field>
+        </record>
+
+        <record id="family_i-produits-et-materiaux-de-construction-a-base-de-laine-de-roche" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">i) Produits et matériaux de construction à base de laine de roche</field>
+        </record>
+
+        <record id="family_j-produits-de-construction-dorigine-vegetale-animale-ou-autres-materiaux-non-cites-dans-une-autre-famille-de-cette-categorie" model="family">
+            <field name="parent_id" ref="family_familles-rep-pmcb"/>
+            <field name="name">j) Produits de construction d’origine végétale, animale, ou autres matériaux non cités dans une autre famille de cette catégorie</field>
+        </record>
+
+        <record id="family_familles-rep-abj" model="family">
+            <field name="name">familles REP ABJ</field>
+        </record>
+
+        <record id="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires" model="family">
+            <field name="parent_id" ref="family_familles-rep-abj"/>
+            <field name="name">1.Outils à main d’entretien du jardin  et petits accessoires</field>
+        </record>
+
+        <record id="family_accessoires-de-culture" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Accessoires de culture</field>
+        </record>
+
+        <record id="family_agrafe-de-grillages" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Agrafe de grillages</field>
+        </record>
+
+        <record id="family_arrosage-goutte-a-goutte" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Arrosage goutte à goutte</field>
+        </record>
+
+        <record id="family_arroseur" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Arroseur</field>
+        </record>
+
+        <record id="family_arrosoir" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Arrosoir</field>
+        </record>
+
+        <record id="family_autres-grands-outils-de-jardin" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Autres grands outils de jardin</field>
+        </record>
+
+        <record id="family_autres-tuyaux" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Autres tuyaux</field>
+        </record>
+
+        <record id="family_balai-a-gazon" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Balai à gazon</field>
+        </record>
+
+        <record id="family_beche" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Bêche</field>
+        </record>
+
+        <record id="family_bisaigue" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Bisaiguë</field>
+        </record>
+
+        <record id="family_broche" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Broche</field>
+        </record>
+
+        <record id="family_brosse" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Brosse</field>
+        </record>
+
+        <record id="family_brouette" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Brouette</field>
+        </record>
+
+        <record id="family_buse" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Buse</field>
+        </record>
+
+        <record id="family_cisaille" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Cisaille</field>
+        </record>
+
+        <record id="family_cognee" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Cognée</field>
+        </record>
+
+        <record id="family_coin-eclateur" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Coin éclateur</field>
+        </record>
+
+        <record id="family_composteur" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Composteur</field>
+        </record>
+
+        <record id="family_coupe-bordure" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Coupe-bordure</field>
+        </record>
+
+        <record id="family_coupe-branche" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Coupe-branche</field>
+        </record>
+
+        <record id="family_cueille-fruits" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Cueille-fruits</field>
+        </record>
+
+        <record id="family_devidoir" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Dévidoir</field>
+        </record>
+
+        <record id="family_enrouleur-de-tuyau-d-arrosage" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Enrouleur de tuyau d'arrosage</field>
+        </record>
+
+        <record id="family_epuisette" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Epuisette</field>
+        </record>
+
+        <record id="family_equipement-dentretien-du-jardin" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Equipement d’entretien du jardin</field>
+        </record>
+
+        <record id="family_faucheuse-debroussailleuse" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Faucheuse - débroussailleuse</field>
+        </record>
+
+        <record id="family_faux-faucille" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Faux / faucille</field>
+        </record>
+
+        <record id="family_fendeur-de-buche" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Fendeur de bûche</field>
+        </record>
+
+        <record id="family_fourche" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Fourche</field>
+        </record>
+
+        <record id="family_goutteur" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Goutteur</field>
+        </record>
+
+        <record id="family_griffe" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Griffe</field>
+        </record>
+
+        <record id="family_hache" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Hache</field>
+        </record>
+
+        <record id="family_hachette" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Hachette</field>
+        </record>
+
+        <record id="family_lame-de-secateur" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Lame de sécateur</field>
+        </record>
+
+        <record id="family_manche-a-outil" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Manche à outil</field>
+        </record>
+
+        <record id="family_merlin-de-bucheron" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Merlin de bûcheron</field>
+        </record>
+
+        <record id="family_outils-d-arrosage-et-de-pulverisation" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Outils d'arrosage et de pulvérisation</field>
+        </record>
+
+        <record id="family_outils-de-bucheronnage" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Outils de bucheronnage</field>
+        </record>
+
+        <record id="family_panier-de-plantation" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Panier de plantation</field>
+        </record>
+
+        <record id="family_pelle-pelle-a-neige" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Pelle, pelle à neige</field>
+        </record>
+
+        <record id="family_petit-outil-de-jardin" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Petit outil de jardin</field>
+        </record>
+
+        <record id="family_pioche" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Pioche</field>
+        </record>
+
+        <record id="family_pistolet" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Pistolet</field>
+        </record>
+
+        <record id="family_pistolet-d-arrosage" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Pistolet d'arrosage</field>
+        </record>
+
+        <record id="family_pluviometre" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Pluviomètre</field>
+        </record>
+
+        <record id="family_pompe-et-accessoires" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Pompe et accessoires</field>
+        </record>
+
+        <record id="family_pulverisateur" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Pulvérisateur</field>
+        </record>
+
+        <record id="family_rateau" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Râteau</field>
+        </record>
+
+        <record id="family_ruche-hotel-a-insectes" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Ruche / hôtel à insectes</field>
+        </record>
+
+        <record id="family_sac-a-dechets-de-jardin" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Sac à déchets de jardin</field>
+        </record>
+
+        <record id="family_scie-a-buche" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Scie à bûche</field>
+        </record>
+
+        <record id="family_scie-arboricole" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Scie arboricole</field>
+        </record>
+
+        <record id="family_scie-de-jardin" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Scie de jardin</field>
+        </record>
+
+        <record id="family_scie-pour-coupe-branches" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Scie pour coupe-branches</field>
+        </record>
+
+        <record id="family_seau" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Seau</field>
+        </record>
+
+        <record id="family_secateur" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Sécateur</field>
+        </record>
+
+        <record id="family_serfouette" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Serfouette</field>
+        </record>
+
+        <record id="family_taillanderie" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Taillanderie</field>
+        </record>
+
+        <record id="family_taille-haie" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Taille-haie</field>
+        </record>
+
+        <record id="family_thermometre" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Thermomètre</field>
+        </record>
+
+        <record id="family_transplantoir" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Transplantoir</field>
+        </record>
+
+        <record id="family_tuyau-d-arrosage" model="family">
+            <field name="parent_id" ref="family_1-outils-a-main-dentretien-du-jardin-et-petits-accessoires"/>
+            <field name="name">Tuyau d'arrosage</field>
+        </record>
+
+        <record id="family_2-equipement-personnel-et-accessoires-de-protection-de-jardinage" model="family">
+            <field name="parent_id" ref="family_familles-rep-abj"/>
+            <field name="name">2.Equipement personnel et accessoires de protection de jardinage</field>
+        </record>
+
+        <record id="family_combinaison-de-protection-phytosanitaire" model="family">
+            <field name="parent_id" ref="family_2-equipement-personnel-et-accessoires-de-protection-de-jardinage"/>
+            <field name="name">Combinaison de protection (phytosanitaire…)</field>
+        </record>
+
+        <record id="family_gant-de-jardinage" model="family">
+            <field name="parent_id" ref="family_2-equipement-personnel-et-accessoires-de-protection-de-jardinage"/>
+            <field name="name">Gant de jardinage</field>
+        </record>
+
+        <record id="family_3-pots-de-fleur-et-contenants" model="family">
+            <field name="parent_id" ref="family_familles-rep-abj"/>
+            <field name="name">3.Pots de fleur et contenants</field>
+        </record>
+
+        <record id="family_auge" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Auge</field>
+        </record>
+
+        <record id="family_bac" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Bac</field>
+        </record>
+
+        <record id="family_bac-a-fleur" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Bac à fleur</field>
+        </record>
+
+        <record id="family_balconniere" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Balconnière</field>
+        </record>
+
+        <record id="family_bassin" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Bassin</field>
+        </record>
+
+        <record id="family_citerne" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Citerne</field>
+        </record>
+
+        <record id="family_contenant" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Contenant</field>
+        </record>
+
+        <record id="family_fut" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Fût</field>
+        </record>
+
+        <record id="family_jardiniere" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Jardinière</field>
+        </record>
+
+        <record id="family_pot-de-fleurs" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Pot de fleurs</field>
+        </record>
+
+        <record id="family_poterie" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Poterie</field>
+        </record>
+
+        <record id="family_recuperateur-d-eau" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Récupérateur d'eau</field>
+        </record>
+
+        <record id="family_reservoir-externe" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Réservoir externe</field>
+        </record>
+
+        <record id="family_soucoupe-de-jardinieres" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Soucoupe de jardinières</field>
+        </record>
+
+        <record id="family_vase-de-jardin" model="family">
+            <field name="parent_id" ref="family_3-pots-de-fleur-et-contenants"/>
+            <field name="name">Vase de jardin</field>
+        </record>
+
+        <record id="family_4-baches-housses-filets-et-films-de-jardinage" model="family">
+            <field name="parent_id" ref="family_familles-rep-abj"/>
+            <field name="name">4.Bâches, housses, filets 
+                et films de jardinage</field>
+        </record>
+
+        <record id="family_bache" model="family">
+            <field name="parent_id" ref="family_4-baches-housses-filets-et-films-de-jardinage"/>
+            <field name="name">Bâche</field>
+        </record>
+
+        <record id="family_bache-de-protection" model="family">
+            <field name="parent_id" ref="family_4-baches-housses-filets-et-films-de-jardinage"/>
+            <field name="name">Bâche de protection</field>
+        </record>
+
+        <record id="family_couverture-a-bulle" model="family">
+            <field name="parent_id" ref="family_4-baches-housses-filets-et-films-de-jardinage"/>
+            <field name="name">Couverture à bulle</field>
+        </record>
+
+        <record id="family_couverture-de-securite-piscine" model="family">
+            <field name="parent_id" ref="family_4-baches-housses-filets-et-films-de-jardinage"/>
+            <field name="name">Couverture de sécurité piscine</field>
+        </record>
+
+        <record id="family_filet" model="family">
+            <field name="parent_id" ref="family_4-baches-housses-filets-et-films-de-jardinage"/>
+            <field name="name">Filet</field>
+        </record>
+
+        <record id="family_filet-de-protection-des-cultures" model="family">
+            <field name="parent_id" ref="family_4-baches-housses-filets-et-films-de-jardinage"/>
+            <field name="name">Filet de protection des cultures</field>
+        </record>
+
+        <record id="family_film-agricole" model="family">
+            <field name="parent_id" ref="family_4-baches-housses-filets-et-films-de-jardinage"/>
+            <field name="name">Film agricole</field>
+        </record>
+
+        <record id="family_film-de-serre" model="family">
+            <field name="parent_id" ref="family_4-baches-housses-filets-et-films-de-jardinage"/>
+            <field name="name">Film de serre</field>
+        </record>
+
+        <record id="family_film-geotextile-hors-autres-films" model="family">
+            <field name="parent_id" ref="family_4-baches-housses-filets-et-films-de-jardinage"/>
+            <field name="name">Film géotextile (hors autres films)</field>
+        </record>
+
+        <record id="family_housse-de-barbecue" model="family">
+            <field name="parent_id" ref="family_4-baches-housses-filets-et-films-de-jardinage"/>
+            <field name="name">Housse de barbecue</field>
+        </record>
+
+        <record id="family_housse-de-parasol" model="family">
+            <field name="parent_id" ref="family_4-baches-housses-filets-et-films-de-jardinage"/>
+            <field name="name">Housse de parasol</field>
+        </record>
+
+        <record id="family_toile-de-paillage" model="family">
+            <field name="parent_id" ref="family_4-baches-housses-filets-et-films-de-jardinage"/>
+            <field name="name">Toile de paillage</field>
+        </record>
+
+        <record id="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses" model="family">
+            <field name="parent_id" ref="family_familles-rep-abj"/>
+            <field name="name">5.Equipements de plein air et leurs accessoires 
+                (hors bâches, filets, housses)</field>
+        </record>
+
+        <record id="family_accessoire-de-barbecue-coffret-tuyau-etc" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Accessoire de barbecue (coffret, tuyau, etc.)</field>
+        </record>
+
+        <record id="family_barbecue-feu-de-bois" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Barbecue (feu de bois)</field>
+        </record>
+
+        <record id="family_barbecue-gaz" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Barbecue (gaz)</field>
+        </record>
+
+        <record id="family_barbecue-fumoir" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Barbecue fumoir</field>
+        </record>
+
+        <record id="family_echelle-de-piscine-amovible" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Echelle de piscine amovible</field>
+        </record>
+
+        <record id="family_elements-de-cuisine-exterieure" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Eléments de cuisine extérieure</field>
+        </record>
+
+        <record id="family_enrouleur-de-bache" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Enrouleur de bâche</field>
+        </record>
+
+        <record id="family_four-a-bois-de-jardin" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Four à bois de jardin</field>
+        </record>
+
+        <record id="family_gazon-artificiel-menager" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Gazon artificiel ménager</field>
+        </record>
+
+        <record id="family_niche" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Niche</field>
+        </record>
+
+        <record id="family_nichoir" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Nichoir</field>
+        </record>
+
+        <record id="family_parasol" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Parasol</field>
+        </record>
+
+        <record id="family_parasol-chauffant-gaz" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Parasol chauffant (gaz)</field>
+        </record>
+
+        <record id="family_pied-de-parasol-dalle" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Pied de parasol, dalle</field>
+        </record>
+
+        <record id="family_plancha-gaz" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Plancha (gaz)</field>
+        </record>
+
+        <record id="family_poulailler" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Poulailler</field>
+        </record>
+
+        <record id="family_table-de-culture" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Table de culture</field>
+        </record>
+
+        <record id="family_tuteur" model="family">
+            <field name="parent_id" ref="family_5-equipements-de-plein-air-et-leurs-accessoires-hors-baches-filets-housses"/>
+            <field name="name">Tuteur</field>
+        </record>
+
+        <record id="family_6-structures-exterieures-non-maconnees" model="family">
+            <field name="parent_id" ref="family_familles-rep-abj"/>
+            <field name="name">6.Structures extérieures non-maçonnées</field>
+        </record>
+
+        <record id="family_abri-a-buches" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Abri à bûches</field>
+        </record>
+
+        <record id="family_abri-d-armoire" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Abri d'armoire</field>
+        </record>
+
+        <record id="family_abri-de-jardin-5m2" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Abri de jardin (moins de 5m²)</field>
+        </record>
+
+        <record id="family_abri-non-maconnes" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Abri non maçonnés</field>
+        </record>
+
+        <record id="family_abri-pour-poubelles" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Abri pour poubelles</field>
+        </record>
+
+        <record id="family_abri-pour-robot-tondeuse" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Abri pour robot tondeuse</field>
+        </record>
+
+        <record id="family_appentis" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Appentis</field>
+        </record>
+
+        <record id="family_arche" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Arche</field>
+        </record>
+
+        <record id="family_bordure" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Bordure</field>
+        </record>
+
+        <record id="family_cache-poubelle" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Cache poubelle</field>
+        </record>
+
+        <record id="family_carport-non-maconne" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Carport non maçonné</field>
+        </record>
+
+        <record id="family_carre-potager" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Carré potager</field>
+        </record>
+
+        <record id="family_chalet-non-maconne" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Chalet non maçonné</field>
+        </record>
+
+        <record id="family_garage-non-maconne" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Garage non maçonné</field>
+        </record>
+
+        <record id="family_gloriette-non-maconnee" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Gloriette non maçonnée</field>
+        </record>
+
+        <record id="family_kiosque-non-maconne" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Kiosque non maçonné</field>
+        </record>
+
+        <record id="family_niche" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Niche</field>
+        </record>
+
+        <record id="family_pergola-non-maconnee" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Pergola non maçonnée</field>
+        </record>
+
+        <record id="family_potager-urbain" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Potager urbain</field>
+        </record>
+
+        <record id="family_serre-de-jardin" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Serre de jardin</field>
+        </record>
+
+        <record id="family_tonnelle" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Tonnelle</field>
+        </record>
+
+        <record id="family_treillis" model="family">
+            <field name="parent_id" ref="family_6-structures-exterieures-non-maconnees"/>
+            <field name="name">Treillis</field>
+        </record>
+
+        <record id="family_familles-rep-dea" model="family">
+            <field name="name">familles REP DEA</field>
+        </record>
+
+        <record id="family_1-meubles-de-salon-sejour-salle-a-manger" model="family">
+            <field name="parent_id" ref="family_familles-rep-dea"/>
+            <field name="name">1.Meubles de salon, séjour, salle à manger</field>
+        </record>
+
+        <record id="family_argentier" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Argentier</field>
+        </record>
+
+        <record id="family_armoire-a-cles" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Armoire à clés</field>
+        </record>
+
+        <record id="family_bibliotheque" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Bibliothèque</field>
+        </record>
+
+        <record id="family_bibus" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Bibus</field>
+        </record>
+
+        <record id="family_bloc-ensemble-living" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Bloc ensemble living</field>
+        </record>
+
+        <record id="family_bout-de-canape" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Bout de canapé</field>
+        </record>
+
+        <record id="family_buffet" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Buffet</field>
+        </record>
+
+        <record id="family_caisson-de-meuble-de-salon" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Caisson de meuble de salon</field>
+        </record>
+
+        <record id="family_chiffonnier" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Chiffonnier</field>
+        </record>
+
+        <record id="family_confiturier" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Confiturier</field>
+        </record>
+
+        <record id="family_console" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Console</field>
+        </record>
+
+        <record id="family_console-murale-tv-hi-fi-avec-tablette" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Console murale TV/Hi-fi avec tablette</field>
+        </record>
+
+        <record id="family_etagere" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Étagère</field>
+        </record>
+
+        <record id="family_etagere-caisson" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Étagère caisson</field>
+        </record>
+
+        <record id="family_etagere-murale" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Étagère murale</field>
+        </record>
+
+        <record id="family_extension-de-table-allonge" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Extension de table, allonge</field>
+        </record>
+
+        <record id="family_facade-de-placard-coulissante-pliante-ou-pivotante" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Façade de placard (coulissante, pliante ou pivotante)</field>
+        </record>
+
+        <record id="family_facade-porte" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Façade porte</field>
+        </record>
+
+        <record id="family_facade-tiroir" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Façade tiroir</field>
+        </record>
+
+        <record id="family_gueridon" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Guéridon</field>
+        </record>
+
+        <record id="family_lingere" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Lingère</field>
+        </record>
+
+        <record id="family_meuble-bar" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Meuble Bar</field>
+        </record>
+
+        <record id="family_meuble-d-aquarium" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Meuble d'aquarium</field>
+        </record>
+
+        <record id="family_meuble-range-cd-dvd" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Meuble range CD/DVD</field>
+        </record>
+
+        <record id="family_meuble-telephone" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Meuble téléphone</field>
+        </record>
+
+        <record id="family_meuble-tv-hi-fi-video" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Meuble TV - Hi-fi – Vidéo</field>
+        </record>
+
+        <record id="family_ottomane" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Ottomane</field>
+        </record>
+
+        <record id="family_paravent-cloisonnette-de-separation-visuelle-ou-phonique" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Paravent, cloisonnette de séparation visuelle ou phonique</field>
+        </record>
+
+        <record id="family_pietement-de-table" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Piétement de table</field>
+        </record>
+
+        <record id="family_plateau-de-table" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Plateau de table</field>
+        </record>
+
+        <record id="family_rehausse-tv" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Rehausse TV</field>
+        </record>
+
+        <record id="family_repose-pieds" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Repose-pieds</field>
+        </record>
+
+        <record id="family_table-gigogne" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Table gigogne</field>
+        </record>
+
+        <record id="family_table-table-basse-table-a-manger" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Table, table basse, table à manger</field>
+        </record>
+
+        <record id="family_tablette-etagere-a-caisson" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Tablette/étagère à caisson</field>
+        </record>
+
+        <record id="family_tiroir-a-caisson" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Tiroir à caisson</field>
+        </record>
+
+        <record id="family_vaisselier-haut-de-vaisselier" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Vaisselier, haut de vaisselier</field>
+        </record>
+
+        <record id="family_support-mural-daccrochage-des-equipements-electriques-ou-electroniques-quincaillerie-daccrochage" model="family">
+            <field name="parent_id" ref="family_1-meubles-de-salon-sejour-salle-a-manger"/>
+            <field name="name">Support mural d’accrochage des équipements électriques ou électroniques (quincaillerie d’accrochage)</field>
+        </record>
+
+        <record id="family_2-meubles-dappoint" model="family">
+            <field name="parent_id" ref="family_familles-rep-dea"/>
+            <field name="name">2.Meubles d’appoint</field>
+        </record>
+
+        <record id="family_amortisseurs-mecaniques-pour-meuble" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Amortisseurs mécaniques pour meuble</field>
+        </record>
+
+        <record id="family_boites-de-rangement" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Boites de rangement</field>
+        </record>
+
+        <record id="family_cave-a-vin" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Cave à vin</field>
+        </record>
+
+        <record id="family_tablettes-panneaux-plans-de-pose-vendus-seuls-en-magasin" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name"> Tablettes/panneaux/plans de pose vendus seuls en magasin :</field>
+        </record>
+
+        <record id="family_compas-pour-meubles" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">compas pour meubles</field>
+        </record>
+
+        <record id="family_cotes-de-remplacement-permettant-aux-meubles-davoir-le-cote-droit-ou-gauche-de-la-meme-couleur-que-la-facade" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">côtés de remplacement permettant aux meubles d’avoir le côté droit ou gauche de la même couleur que la façade</field>
+        </record>
+
+        <record id="family_cubes-de-rangement" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Cubes de rangement</field>
+        </record>
+
+        <record id="family_etagere-a-chapeaux" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Étagère à chapeaux</field>
+        </record>
+
+        <record id="family_etagere-a-vin-range-bouteille" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Etagère à vin, range bouteille</field>
+        </record>
+
+        <record id="family_extension-de-table" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Extension de table</field>
+        </record>
+
+        <record id="family_feuilles-de-stratifie-concues-pour-un-plan-de-travail" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Feuilles de stratifié conçues pour un plan de travail</field>
+        </record>
+
+        <record id="family_filet-de-rangement" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Filet de rangement</field>
+        </record>
+
+        <record id="family_fileurs" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Fileurs</field>
+        </record>
+
+        <record id="family_jambages-assortis-aux-facades" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Jambages assortis aux façades </field>
+        </record>
+
+        <record id="family_kits-coulissants" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Kits coulissants</field>
+        </record>
+
+        <record id="family_meuble-hotte" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Meuble hotte</field>
+        </record>
+
+        <record id="family_partie-de-structure-modulaire-pour-meubles-de-rangement" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Partie de structure modulaire pour meubles de rangement</field>
+        </record>
+
+        <record id="family_pieds-metal-bois-pour-caisson-table-lit" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Pieds métal, bois, pour caisson, table, lit…</field>
+        </record>
+
+        <record id="family_pietement-hors-bureau-et-sieges" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Piétement hors bureau et sièges</field>
+        </record>
+
+        <record id="family_porte-manteaux-sur-pied" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Porte-manteaux sur pied</field>
+        </record>
+
+        <record id="family_portes-battantes-de-meuble-y-compris-placards" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Portes battantes de meuble (y compris placards)</field>
+        </record>
+
+        <record id="family_portes-coulissantes-de-meuble-y-compris-placards" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Portes coulissantes de meuble (y compris placards)</field>
+        </record>
+
+        <record id="family_raccord-de-meubles-modulaires" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Raccord de meubles modulaires</field>
+        </record>
+
+        <record id="family_rails-coulisses-a-tiroirs" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">rails, coulisses à tiroirs</field>
+        </record>
+
+        <record id="family_rangement-coulissant-pour-caisson" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Rangement coulissant pour caisson</field>
+        </record>
+
+        <record id="family_rayonnage" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Rayonnage</field>
+        </record>
+
+        <record id="family_socles-assortis-aux-facades-pour-cacher-les-pieds" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Socles assortis aux façades pour cacher les pieds</field>
+        </record>
+
+        <record id="family_structure-de-rangement-y-compris-en-tissu" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Structure de rangement, y compris en tissu</field>
+        </record>
+
+        <record id="family_tablette-additionnelle-pour-meuble-de-rangement" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Tablette additionnelle pour meuble de rangement</field>
+        </record>
+
+        <record id="family_tiroirs-motorises" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Tiroirs motorisés</field>
+        </record>
+
+        <record id="family_tourillons" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Tourillons</field>
+        </record>
+
+        <record id="family_toute-la-tabletterie-les-plans-de-pose-de-travail-en-bois-massif-en-panneaux-de-particules-ou-de-fibres-en-contreplaque-sans-exception" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Toute la tabletterie, les plans de pose, de travail (en bois massif, en panneaux de particules ou de fibres, en contreplaqué) 
+                sans exception</field>
+        </record>
+
+        <record id="family_toute-quincaillerie-specifiquement-destinee-a-etre-utilisee-sur-un-meuble" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Toute quincaillerie spécifiquement destinée à être utilisée sur un meuble</field>
+        </record>
+
+        <record id="family_treteaux" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Tréteaux</field>
+        </record>
+
+        <record id="family_vis-specifiquement-destinees-a-lameublement-vis-de-liaison-vis-auto-tourillonnante" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Vis spécifiquement destinées à l’ameublement (vis de liaison, vis auto-tourillonnante…)</field>
+        </record>
+
+        <record id="family_bacs-de-rangement-boites-de-rangement-sans-exception" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Bacs de rangement, boites de rangement… (sans exception)</field>
+        </record>
+
+        <record id="family_tasseaux" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Tasseaux</field>
+        </record>
+
+        <record id="family_bande-de-chant" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Bande de chant</field>
+        </record>
+
+        <record id="family_boutons-et-poignees-de-meubles" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Boutons et poignées de meubles</field>
+        </record>
+
+        <record id="family_charnieres-pour-ameublement" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Charnières pour ameublement</field>
+        </record>
+
+        <record id="family_elements-de-suspension-patere-etendoir" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Eléments de suspension (patère, étendoir…) </field>
+        </record>
+
+        <record id="family_equerres-et-pattes-dameublement" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Equerres et pattes d’ameublement</field>
+        </record>
+
+        <record id="family_housse-de-dosseret" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Housse de dosseret</field>
+        </record>
+
+        <record id="family_loquetaux" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Loquetaux…</field>
+        </record>
+
+        <record id="family_mobilier-animalier" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Mobilier animalier</field>
+        </record>
+
+        <record id="family_panieres-et-paniers-a-linge" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Panières et paniers (à linge…)</field>
+        </record>
+
+        <record id="family_panneaux-a-la-decoupe-quelque-soit-le-materiau-bois-panneaux-de-particules-ou-de-fibres-contreplaques-verre-composite-pierre" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Panneaux à la découpe, quelque soit le matériau (bois, panneaux de particules ou de fibres, contreplaqués, verre, composite, pierre...)</field>
+        </record>
+
+        <record id="family_produits-vendus-avec-de-la-quincaillerie-type-equerres-etc" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Produits vendus avec de la quincaillerie type équerres, etc.</field>
+        </record>
+
+        <record id="family_revetement-de-plan" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Revêtement de plan</field>
+        </record>
+
+        <record id="family_table-a-repasser" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Table à repasser</field>
+        </record>
+
+        <record id="family_housse-de-table-a-repasser" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Housse de table à repasser</field>
+        </record>
+
+        <record id="family_servante-d-atelier" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Servante d'atelier</field>
+        </record>
+
+        <record id="family_poubelle-integree-ou-non" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Poubelle (intégrée ou non)</field>
+        </record>
+
+        <record id="family_taquets-ex-de-bibliotheque" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Taquets (ex. de bibliothèque)</field>
+        </record>
+
+        <record id="family_caisse-a-monnaie-les-coffre-forts-et-boite-aux-lettres-sont-exclus" model="family">
+            <field name="parent_id" ref="family_2-meubles-dappoint"/>
+            <field name="name">Caisse à monnaie (Les coffre-forts et boîte aux lettres sont exclus)</field>
+        </record>
+
+        <record id="family_3-meubles-de-chambre-a-coucher" model="family">
+            <field name="parent_id" ref="family_familles-rep-dea"/>
+            <field name="name">3.Meubles de chambre à coucher</field>
+        </record>
+
+        <record id="family_armoire-penderie-de-chambre-a-coucher" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Armoire / penderie de chambre à coucher</field>
+        </record>
+
+        <record id="family_armoire-lit" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Armoire-lit</field>
+        </record>
+
+        <record id="family_bac-de-rangement-bac-de-rangement-a-roulettes" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Bac de rangement, bac de rangement à roulettes</field>
+        </record>
+
+        <record id="family_barriere-de-lit-reliee-au-couchage" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Barrière de lit reliée au couchage</field>
+        </record>
+
+        <record id="family_cadre-de-lit-tete-de-lit" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Cadre de lit, tête de lit</field>
+        </record>
+
+        <record id="family_caisson-de-chambre-a-coucher" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Caisson de chambre à coucher</field>
+        </record>
+
+        <record id="family_coffre" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Coffre</field>
+        </record>
+
+        <record id="family_coiffeuse" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Coiffeuse</field>
+        </record>
+
+        <record id="family_commode" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Commode</field>
+        </record>
+
+        <record id="family_couchette-enfant" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Couchette enfant</field>
+        </record>
+
+        <record id="family_dosseret" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Dosseret</field>
+        </record>
+
+        <record id="family_dressing" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Dressing</field>
+        </record>
+
+        <record id="family_etagere-au-sol-murale" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Étagère (au sol, murale…)</field>
+        </record>
+
+        <record id="family_lit-d-appoint" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Lit d'appoint</field>
+        </record>
+
+        <record id="family_lit-de-camp" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Lit de camp</field>
+        </record>
+
+        <record id="family_lit-evolutif-junior" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Lit évolutif junior</field>
+        </record>
+
+        <record id="family_lit-fixe-pliant" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Lit fixe pliant</field>
+        </record>
+
+        <record id="family_lit-pliant" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Lit pliant</field>
+        </record>
+
+        <record id="family_lit-pont" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Lit pont</field>
+        </record>
+
+        <record id="family_lit-relevable" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Lit relevable</field>
+        </record>
+
+        <record id="family_lit-retractable" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Lit rétractable</field>
+        </record>
+
+        <record id="family_malle" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Malle</field>
+        </record>
+
+        <record id="family_meuble-de-rangement-de-chambre-a-coucher" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Meuble de rangement de chambre à coucher</field>
+        </record>
+
+        <record id="family_meuble-et-table-a-langer" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Meuble et table à langer</field>
+        </record>
+
+        <record id="family_paravents" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Paravents</field>
+        </record>
+
+        <record id="family_placards-pour-chambre-a-coucher" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Placards pour chambre à coucher</field>
+        </record>
+
+        <record id="family_pont" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Pont</field>
+        </record>
+
+        <record id="family_portant" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Portant</field>
+        </record>
+
+        <record id="family_semainier" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Semainier</field>
+        </record>
+
+        <record id="family_structures-de-lit-superposes-ou-non" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Structures de lit (superposés ou non)</field>
+        </record>
+
+        <record id="family_table-de-chevet" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Table de chevet</field>
+        </record>
+
+        <record id="family_table-de-massagelit" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Table de massagelit</field>
+        </record>
+
+        <record id="family_tiroir-de-lit" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Tiroir de lit</field>
+        </record>
+
+        <record id="family_tiroir-bloc-tiroir" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Tiroir, bloc tiroir</field>
+        </record>
+
+        <record id="family_tringle-a-penderie" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Tringle à penderie</field>
+        </record>
+
+        <record id="family_valet-serviteur" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Valet / serviteur </field>
+        </record>
+
+        <record id="family_hamac-a-peluches" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Hamac à peluches</field>
+        </record>
+
+        <record id="family_table-ludique-bureau-ludique-pupitre" model="family">
+            <field name="parent_id" ref="family_3-meubles-de-chambre-a-coucher"/>
+            <field name="name">Table ludique, bureau ludique, pupitre</field>
+        </record>
+
+        <record id="family_4-literie" model="family">
+            <field name="parent_id" ref="family_familles-rep-dea"/>
+            <field name="name">4.Literie</field>
+        </record>
+
+        <record id="family_cadre-a-lattes" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Cadre à lattes</field>
+        </record>
+
+        <record id="family_dosseret-ou-tete-de-lit" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Dosseret ou tête de lit</field>
+        </record>
+
+        <record id="family_lit-pour-animaux-domestiques" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Lit pour animaux domestiques</field>
+        </record>
+
+        <record id="family_matelas" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Matelas</field>
+        </record>
+
+        <record id="family_matelas-anti-escarres" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Matelas anti-escarres</field>
+        </record>
+
+        <record id="family_matelas-bebe" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Matelas bébé</field>
+        </record>
+
+        <record id="family_matelas-de-jardin" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Matelas de jardin</field>
+        </record>
+
+        <record id="family_matelas-gonflable-a-fonction-de-couchage" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Matelas gonflable à fonction de couchage</field>
+        </record>
+
+        <record id="family_parc-a-bebe-si-fonction-lit" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Parc à bébé (si fonction lit)</field>
+        </record>
+
+        <record id="family_sommier-a-lattes" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Sommier à lattes</field>
+        </record>
+
+        <record id="family_sommier-bebe" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Sommier bébé</field>
+        </record>
+
+        <record id="family_sommier-fagot" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Sommier fagot</field>
+        </record>
+
+        <record id="family_sommier-futon" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Sommier futon</field>
+        </record>
+
+        <record id="family_sommier-motorise" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Sommier motorisé</field>
+        </record>
+
+        <record id="family_sommier-relaxation-electrique" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Sommier relaxation électrique</field>
+        </record>
+
+        <record id="family_sommier-relaxation-mecanique" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Sommier relaxation mécanique</field>
+        </record>
+
+        <record id="family_sommier-tapissier" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Sommier tapissier</field>
+        </record>
+
+        <record id="family_sur-matelas" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Sur-matelas </field>
+        </record>
+
+        <record id="family_sur-matelas-type-litier-comportant-une-ame-en-mousse-latex-ou-ressort" model="family">
+            <field name="parent_id" ref="family_4-literie"/>
+            <field name="name">Sur-matelas type litier comportant une âme en mousse, latex ou ressort</field>
+        </record>
+
+        <record id="family_5-meubles-de-bureau" model="family">
+            <field name="parent_id" ref="family_familles-rep-dea"/>
+            <field name="name">5.Meubles de bureau</field>
+        </record>
+
+        <record id="family_armoire-de-bureau-tous-types-sauf-mention-explicite-dans-les-exclusions" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Armoire de bureau tous types (sauf mention explicite dans les exclusions)</field>
+        </record>
+
+        <record id="family_banque-daccueil" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Banque d’accueil</field>
+        </record>
+
+        <record id="family_bloc-de-classement" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Bloc de classement</field>
+        </record>
+
+        <record id="family_bloc-tiroir-a-roulettes-bloc-tiroir-casier-industriel" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Bloc tiroir à roulettes, bloc tiroir casier industriel</field>
+        </record>
+
+        <record id="family_bureau" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Bureau</field>
+        </record>
+
+        <record id="family_bureau-assis-debout" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Bureau assis-debout</field>
+        </record>
+
+        <record id="family_bureau-enfant" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Bureau enfant</field>
+        </record>
+
+        <record id="family_caisson-de-rangement-caisson-a-roulettes" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Caisson de rangement, caisson à roulettes</field>
+        </record>
+
+        <record id="family_chariot-imprimante-multimedia-et-pour-video-projection" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Chariot imprimante, multimédia et pour vidéo projection</field>
+        </record>
+
+        <record id="family_chevalet-decriture" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Chevalet d’écriture</field>
+        </record>
+
+        <record id="family_colonne-colonne-rotative" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Colonne, colonne rotative</field>
+        </record>
+
+        <record id="family_etagere-bureau" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Étagère bureau</field>
+        </record>
+
+        <record id="family_grille-daffichage" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Grille d’affichage</field>
+        </record>
+
+        <record id="family_mange-debout" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Mange-debout</field>
+        </record>
+
+        <record id="family_meuble-bar-a-cafe" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Meuble bar à café</field>
+        </record>
+
+        <record id="family_meuble-classeur" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Meuble classeur</field>
+        </record>
+
+        <record id="family_meuble-de-separation" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Meuble de séparation</field>
+        </record>
+
+        <record id="family_meuble-porte-revue-sur-pied" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Meuble porte revue sur pied</field>
+        </record>
+
+        <record id="family_pietement-de-bureau" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Piétement de bureau</field>
+        </record>
+
+        <record id="family_plateau-de-bureau" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Plateau de bureau</field>
+        </record>
+
+        <record id="family_pupitre-de-conference" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Pupitre de conférence</field>
+        </record>
+
+        <record id="family_rails-pour-dossiers-suspendus" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Rails pour dossiers suspendus</field>
+        </record>
+
+        <record id="family_rayonnage-charge-legere" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Rayonnage charge légère</field>
+        </record>
+
+        <record id="family_retour-angle-de-bureau" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Retour angle de bureau</field>
+        </record>
+
+        <record id="family_secretaire" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Secrétaire</field>
+        </record>
+
+        <record id="family_support-pour-unite-centrale-d-ordinateur-ou-pour-ordinateur-portable" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Support pour unité centrale d'ordinateur ou pour ordinateur portable</field>
+        </record>
+
+        <record id="family_sur-meuble-bureau" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Sur-meuble bureau</field>
+        </record>
+
+        <record id="family_table-de-reunion" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Table de réunion</field>
+        </record>
+
+        <record id="family_table-pour-ordinateur-portable" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Table pour ordinateur portable</field>
+        </record>
+
+        <record id="family_tableau-blanc-pour-affichage-professionnel" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Tableau blanc pour affichage (professionnel)</field>
+        </record>
+
+        <record id="family_tableau-decriture" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Tableau d’écriture</field>
+        </record>
+
+        <record id="family_tablette-coulissante-pour-clavier-informatique" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Tablette coulissante pour clavier informatique</field>
+        </record>
+
+        <record id="family_tablette-murale" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Tablette murale</field>
+        </record>
+
+        <record id="family_vitrine-vitrine-murale-vitrine-dexposition" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Vitrine, Vitrine murale, vitrine d’exposition</field>
+        </record>
+
+        <record id="family_voile-de-fond-de-bureau" model="family">
+            <field name="parent_id" ref="family_5-meubles-de-bureau"/>
+            <field name="name">Voile de fond de bureau</field>
+        </record>
+
+        <record id="family_6-meubles-de-cuisine" model="family">
+            <field name="parent_id" ref="family_familles-rep-dea"/>
+            <field name="name">6.Meubles de cuisine</field>
+        </record>
+
+        <record id="family_armoire" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Armoire</field>
+        </record>
+
+        <record id="family_armoire-pour-produits-dentretien" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Armoire pour produits d’entretien</field>
+        </record>
+
+        <record id="family_bande-de-chant-pour-plan-de-travail" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Bande de chant pour plan de travail</field>
+        </record>
+
+        <record id="family_bandeau-de-four" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Bandeau de four</field>
+        </record>
+
+        <record id="family_buffet-vaisselier" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Buffet, vaisselier</field>
+        </record>
+
+        <record id="family_cache-lumiere" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Cache-lumière</field>
+        </record>
+
+        <record id="family_caisson-tous-types" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Caisson (tous types)</field>
+        </record>
+
+        <record id="family_casier-a-bouteilles" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Casier à bouteilles</field>
+        </record>
+
+        <record id="family_casserolier" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Casserolier</field>
+        </record>
+
+        <record id="family_corniche" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Corniche</field>
+        </record>
+
+        <record id="family_credence" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Crédence</field>
+        </record>
+
+        <record id="family_cremaillere" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Crémaillère</field>
+        </record>
+
+        <record id="family_desserte" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Desserte</field>
+        </record>
+
+        <record id="family_developpe-de-tiroir" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Développé de tiroir</field>
+        </record>
+
+        <record id="family_escabeau-solidaire-d-un-meuble" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Escabeau solidaire d'un meuble</field>
+        </record>
+
+        <record id="family_etabli-billot" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Établi, billot</field>
+        </record>
+
+        <record id="family_etagere-a-epices" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Étagère à épices</field>
+        </record>
+
+        <record id="family_etagere-murale-d-appoint" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Étagère murale d'appoint</field>
+        </record>
+
+        <record id="family_etagere-ou-casier-a-vin" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Étagère ou casier à vin</field>
+        </record>
+
+        <record id="family_facade" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Façade</field>
+        </record>
+
+        <record id="family_facade-de-lave-vaisselle" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Façade de lave-vaisselle</field>
+        </record>
+
+        <record id="family_fileur" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Fileur</field>
+        </record>
+
+        <record id="family_huche-huche-a-pain" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Huche, huche à pain</field>
+        </record>
+
+        <record id="family_ilot-central-de-cuisine" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Îlot central de cuisine</field>
+        </record>
+
+        <record id="family_joue-de-finition" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Joue de finition</field>
+        </record>
+
+        <record id="family_kit-de-credence" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Kit de crédence</field>
+        </record>
+
+        <record id="family_mange-debout-de-cuisine" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Mange-debout de cuisine</field>
+        </record>
+
+        <record id="family_marche-pied-solidaire-d-un-meuble" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Marche-pied solidaire d'un meuble</field>
+        </record>
+
+        <record id="family_meuble-de-cuisine" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Meuble de cuisine</field>
+        </record>
+
+        <record id="family_meuble-de-tri" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Meuble de tri</field>
+        </record>
+
+        <record id="family_meuble-evier" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Meuble évier</field>
+        </record>
+
+        <record id="family_meuble-haut-bas-colonne" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Meuble haut, bas, colonne</field>
+        </record>
+
+        <record id="family_meuble-micro-ondes" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Meuble micro-ondes</field>
+        </record>
+
+        <record id="family_meuble-range-bouteilles" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Meuble range-bouteilles</field>
+        </record>
+
+        <record id="family_plan-a-carreler" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Plan à carreler</field>
+        </record>
+
+        <record id="family_plan-de-travail" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Plan de travail</field>
+        </record>
+
+        <record id="family_plinthe-de-meuble" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Plinthe de meuble</field>
+        </record>
+
+        <record id="family_socle-au-sol-pour-caisson" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Socle au sol pour caisson</field>
+        </record>
+
+        <record id="family_table-de-preparation-table-ilot-central" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Table de préparation, table îlot central</field>
+        </record>
+
+        <record id="family_table-encastrable-se-fixant-dans-les-tiroirs" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Table encastrable se fixant dans les tiroirs</field>
+        </record>
+
+        <record id="family_terminal-haut-ou-bas" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Terminal haut ou bas</field>
+        </record>
+
+        <record id="family_tiroirs" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Tiroirs</field>
+        </record>
+
+        <record id="family_range-couverts" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Range-couverts</field>
+        </record>
+
+        <record id="family_revetements-de-portes-de-placard-de-plan-de-travail" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Revêtements de portes de placard, de plan de travail...</field>
+        </record>
+
+        <record id="family_poubelle-integree-ou-non" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Poubelle (intégrée ou non)</field>
+        </record>
+
+        <record id="family_egouttoir" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Egouttoir</field>
+        </record>
+
+        <record id="family_credence-adhesive" model="family">
+            <field name="parent_id" ref="family_6-meubles-de-cuisine"/>
+            <field name="name">Crédence adhésive</field>
+        </record>
+
+        <record id="family_7-meubles-de-salle-de-bain" model="family">
+            <field name="parent_id" ref="family_familles-rep-dea"/>
+            <field name="name">7.Meubles de salle de bain</field>
+        </record>
+
+        <record id="family_armoire-de-toilette-tous-types-y-compris-avec-eclairage-ou-prise-electrique-inclus" model="family">
+            <field name="parent_id" ref="family_7-meubles-de-salle-de-bain"/>
+            <field name="name">Armoire de toilette tous types y compris avec éclairage ou prise électrique inclus.</field>
+        </record>
+
+        <record id="family_bloc-miroir-armoire-de-toilette-y-compris-avec-eclairage-ou-prise-electrique-inclus" model="family">
+            <field name="parent_id" ref="family_7-meubles-de-salle-de-bain"/>
+            <field name="name">Bloc miroir (armoire de toilette), y compris avec éclairage ou prise électrique inclus.</field>
+        </record>
+
+        <record id="family_bloc-tiroir-a-roulettes" model="family">
+            <field name="parent_id" ref="family_7-meubles-de-salle-de-bain"/>
+            <field name="name">Bloc tiroir à roulettes</field>
+        </record>
+
+        <record id="family_bloc-tiroir-au-sol" model="family">
+            <field name="parent_id" ref="family_7-meubles-de-salle-de-bain"/>
+            <field name="name">Bloc tiroir au sol</field>
+        </record>
+
+        <record id="family_colonne-de-rangement" model="family">
+            <field name="parent_id" ref="family_7-meubles-de-salle-de-bain"/>
+            <field name="name">Colonne de rangement</field>
+        </record>
+
+        <record id="family_element-de-rangement-sous-lavabo" model="family">
+            <field name="parent_id" ref="family_7-meubles-de-salle-de-bain"/>
+            <field name="name">Élément de rangement sous lavabo</field>
+        </record>
+
+        <record id="family_facade-porte-tiroir" model="family">
+            <field name="parent_id" ref="family_7-meubles-de-salle-de-bain"/>
+            <field name="name">Façade porte, tiroir</field>
+        </record>
+
+        <record id="family_meuble-sous-vasque" model="family">
+            <field name="parent_id" ref="family_7-meubles-de-salle-de-bain"/>
+            <field name="name">Meuble sous vasque</field>
+        </record>
+
+        <record id="family_plan-a-langer" model="family">
+            <field name="parent_id" ref="family_7-meubles-de-salle-de-bain"/>
+            <field name="name">Plan à langer</field>
+        </record>
+
+        <record id="family_siege-de-bain" model="family">
+            <field name="parent_id" ref="family_7-meubles-de-salle-de-bain"/>
+            <field name="name">Siège de bain</field>
+        </record>
+
+        <record id="family_sous-lavabo" model="family">
+            <field name="parent_id" ref="family_7-meubles-de-salle-de-bain"/>
+            <field name="name">Sous-lavabo</field>
+        </record>
+
+        <record id="family_tablette-murale-de-salle-de-bain" model="family">
+            <field name="parent_id" ref="family_7-meubles-de-salle-de-bain"/>
+            <field name="name">Tablette murale de salle de bain</field>
+        </record>
+
+        <record id="family_accessoires-de-pose-ou-d-accrochage-devidoir-papier-wc-support-brosse-wc-porte-savon" model="family">
+            <field name="parent_id" ref="family_7-meubles-de-salle-de-bain"/>
+            <field name="name">Accessoires de pose ou d'accrochage (dévidoir papier wc, support brosse WC, porte savon…)</field>
+        </record>
+
+        <record id="family_8-meubles-de-jardin" model="family">
+            <field name="parent_id" ref="family_familles-rep-dea"/>
+            <field name="name">8.Meubles de jardin</field>
+        </record>
+
+        <record id="family_bout-de-canape-de-jardin" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Bout de canapé de jardin</field>
+        </record>
+
+        <record id="family_desserte-de-jardin" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Desserte de jardin</field>
+        </record>
+
+        <record id="family_etabli-d-atelier" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Établi d'atelier</field>
+        </record>
+
+        <record id="family_gueridon-de-jardin" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Guéridon de jardin</field>
+        </record>
+
+        <record id="family_meuble-bar-de-jardin" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Meuble Bar de jardin</field>
+        </record>
+
+        <record id="family_paravent-cloisonnette-de-separation-visuelle-ou-phonique-amovible-de-jardin" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Paravent, cloisonnette de séparation visuelle ou phonique amovible de jardin</field>
+        </record>
+
+        <record id="family_range-outils" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Range-outils</field>
+        </record>
+
+        <record id="family_support-de-barbecue" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Support de barbecue</field>
+        </record>
+
+        <record id="family_support-de-plancha" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Support de plancha</field>
+        </record>
+
+        <record id="family_table-basse-de-jardin" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Table basse de jardin</field>
+        </record>
+
+        <record id="family_table-dexterieur" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Table d’extérieur</field>
+        </record>
+
+        <record id="family_table-de-camping" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Table de camping</field>
+        </record>
+
+        <record id="family_table-de-jardin" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Table de jardin</field>
+        </record>
+
+        <record id="family_table-de-pique-nique" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Table de pique-nique</field>
+        </record>
+
+        <record id="family_valisette-de-camping-table-et-chaise-en-une-seule-structure-pliante" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Valisette de camping (table et chaise en une seule structure pliante)</field>
+        </record>
+
+        <record id="family_serre-buches-et-range-buches" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Serre-buches et range bûches</field>
+        </record>
+
+        <record id="family_armoires-de-jardin" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Armoires de jardin</field>
+        </record>
+
+        <record id="family_table-de-rempotage-et-support-de-jardiniere" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Table de rempotage et support de jardinière</field>
+        </record>
+
+        <record id="family_coffres-de-jardin" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Coffres de jardin</field>
+        </record>
+
+        <record id="family_housse-de-protection-d-element-d-ameublement" model="family">
+            <field name="parent_id" ref="family_8-meubles-de-jardin"/>
+            <field name="name">Housse de protection d'élément d'ameublement</field>
+        </record>
+
+        <record id="family_9-siege" model="family">
+            <field name="parent_id" ref="family_familles-rep-dea"/>
+            <field name="name">9.Siège</field>
+        </record>
+
+        <record id="family_assise-medicale-non-electrique-non-motorisee" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Assise médicale non électrique/non motorisée</field>
+        </record>
+
+        <record id="family_bain-de-soleil" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Bain de soleil</field>
+        </record>
+
+        <record id="family_balancelle-de-jardin" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Balancelle de jardin</field>
+        </record>
+
+        <record id="family_banc" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Banc</field>
+        </record>
+
+        <record id="family_banc-de-jardin" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Banc de jardin</field>
+        </record>
+
+        <record id="family_banc-scolaire" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Banc scolaire</field>
+        </record>
+
+        <record id="family_banc-coffre" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Banc-coffre</field>
+        </record>
+
+        <record id="family_banquette-cafe-hotel-restaurant" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Banquette café, hôtel, restaurant</field>
+        </record>
+
+        <record id="family_canape-de-jardin-dexterieur" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Canapé de jardin, d’extérieur</field>
+        </record>
+
+        <record id="family_canape-lit" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Canapé lit</field>
+        </record>
+
+        <record id="family_canape-fauteuil-daccueil" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Canapé, fauteuil d’accueil</field>
+        </record>
+
+        <record id="family_chaise-de-bar-cafe-restaurant" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chaise de bar, café, restaurant</field>
+        </record>
+
+        <record id="family_chaise-de-classe" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chaise de classe</field>
+        </record>
+
+        <record id="family_chaise-de-jardin-dexterieur" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chaise de jardin, d’extérieur</field>
+        </record>
+
+        <record id="family_chaise-de-massage" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chaise de massage</field>
+        </record>
+
+        <record id="family_chaise-de-reception" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chaise de réception</field>
+        </record>
+
+        <record id="family_chaise-de-tabletterie" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chaise de tabletterie</field>
+        </record>
+
+        <record id="family_chaise-enfants" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chaise enfants</field>
+        </record>
+
+        <record id="family_chaise-evolutive-de-naissance-junior" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chaise évolutive de naissance junior</field>
+        </record>
+
+        <record id="family_chaise-haute" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chaise haute</field>
+        </record>
+
+        <record id="family_chaise-longue-fixe-de-jardin" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chaise longue fixe de jardin</field>
+        </record>
+
+        <record id="family_chaise-longue-pliante-de-jardin" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chaise longue pliante de jardin</field>
+        </record>
+
+        <record id="family_chaise-pliable" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chaise pliable</field>
+        </record>
+
+        <record id="family_chaise-pliante" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chaise pliante</field>
+        </record>
+
+        <record id="family_chaise-chaise-polyvalente" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chaise, chaise polyvalente</field>
+        </record>
+
+        <record id="family_chauffeuse" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Chauffeuse</field>
+        </record>
+
+        <record id="family_coussin-de-bain-de-soleil" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Coussin de bain de soleil</field>
+        </record>
+
+        <record id="family_divan-pour-animal-domestique" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Divan pour animal domestique</field>
+        </record>
+
+        <record id="family_fauteuil-bebe-mini-fauteuil-club" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Fauteuil bébé, mini fauteuil club</field>
+        </record>
+
+        <record id="family_fauteuil-de-jardin-dexterieur" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Fauteuil de jardin, d’extérieur</field>
+        </record>
+
+        <record id="family_fauteuil-de-relaxation" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Fauteuil de relaxation</field>
+        </record>
+
+        <record id="family_fauteuil-de-salon-de-coiffure-non-electrique" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Fauteuil de salon de coiffure non-électrique</field>
+        </record>
+
+        <record id="family_fauteuil-gonflable" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Fauteuil gonflable</field>
+        </record>
+
+        <record id="family_galette-de-siege" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Galette de siège</field>
+        </record>
+
+        <record id="family_hamac-de-jardin" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Hamac de jardin</field>
+        </record>
+
+        <record id="family_meridienne" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Méridienne</field>
+        </record>
+
+        <record id="family_meridienne-de-jardin" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Méridienne de jardin</field>
+        </record>
+
+        <record id="family_meuble-hamac" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Meuble hamac</field>
+        </record>
+
+        <record id="family_partie-de-siege-accoudoir-assise-pietement-roulettes-dossier" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Partie de siège : accoudoir, assise, piétement, roulettes, dossier</field>
+        </record>
+
+        <record id="family_pietement-de-siege" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Piètement de siège</field>
+        </record>
+
+        <record id="family_pouf-poire-coussin-au-sol-pouf-micro-billes-bebe" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Pouf, poire, coussin au sol, pouf micro-billes bébé</field>
+        </record>
+
+        <record id="family_siege-articule-electrique8electrique" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Siège articulé électrique8électrique</field>
+        </record>
+
+        <record id="family_siege-articule-mecanique" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Siège articulé mécanique</field>
+        </record>
+
+        <record id="family_siege-dexterieur" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Siège d’extérieur</field>
+        </record>
+
+        <record id="family_siege-de-camping" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Siège de camping</field>
+        </record>
+
+        <record id="family_siege-de-direction" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Siège de direction</field>
+        </record>
+
+        <record id="family_siege-de-douche-hopital" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Siège de douche hôpital</field>
+        </record>
+
+        <record id="family_siege-de-table" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Siège de table</field>
+        </record>
+
+        <record id="family_siege-operateur" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Siège opérateur</field>
+        </record>
+
+        <record id="family_siege-pour-animal-domestique" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Siège pour animal domestique</field>
+        </record>
+
+        <record id="family_siege-transformable-en-lit-convertible" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Siège transformable en lit, convertible</field>
+        </record>
+
+        <record id="family_siege-visiteur" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Siège visiteur</field>
+        </record>
+
+        <record id="family_support-hamac-de-jardin" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Support hamac de jardin</field>
+        </record>
+
+        <record id="family_tabouret-tabouret-datelier-tabouret-de-bar-tabouret-de-laboratoire" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Tabouret, tabouret d’atelier, tabouret de bar, tabouret de laboratoire</field>
+        </record>
+
+        <record id="family_transat-bebe" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Transat bébé</field>
+        </record>
+
+        <record id="family_tabouret-enfant" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Tabouret enfant</field>
+        </record>
+
+        <record id="family_transat-de-bain-bebe" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Transat de bain bébé</field>
+        </record>
+
+        <record id="family_tissu-d-ameublement" model="family">
+            <field name="parent_id" ref="family_9-siege"/>
+            <field name="name">Tissu d'ameublement</field>
+        </record>
+
+        <record id="family_10-mobiliers-techniques-commerciaux-et-de-collectivite" model="family">
+            <field name="parent_id" ref="family_familles-rep-dea"/>
+            <field name="name">10.Mobiliers techniques, commerciaux et de collectivité</field>
+        </record>
+
+        <record id="family_agenouilloire" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Agenouilloire</field>
+        </record>
+
+        <record id="family_armoires-tous-types-sauf-mention-explicite-dans-les-exclusions" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Armoires tous types (sauf mention explicite dans les exclusions)</field>
+        </record>
+
+        <record id="family_bac-a-bd" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Bac à BD</field>
+        </record>
+
+        <record id="family_bac-a-livres" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Bac à livres</field>
+        </record>
+
+        <record id="family_bahut-bas-bahut-haut-bahut-de-cafeteria-et-restauration-collective" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Bahut bas, bahut haut, bahut de cafétéria et restauration collective</field>
+        </record>
+
+        <record id="family_balancelle" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Balancelle</field>
+        </record>
+
+        <record id="family_banques-de-pret" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Banques de prêt</field>
+        </record>
+
+        <record id="family_bras-perroquet" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Bras-perroquet</field>
+        </record>
+
+        <record id="family_broche-fond-a-lame" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Broche fond à lame</field>
+        </record>
+
+        <record id="family_buffet-de-petit-dejeuner" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Buffet de petit déjeuner</field>
+        </record>
+
+        <record id="family_bureau-tous-types-de-type-technique-professionnel" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Bureau tous types de type technique/professionnel </field>
+        </record>
+
+        <record id="family_cabines-dessayage" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Cabines d’essayage</field>
+        </record>
+
+        <record id="family_casier-de-rangement" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Casier de rangement</field>
+        </record>
+
+        <record id="family_chariot-a-debarrasser-chariot-de-service-chariot-echelle" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Chariot à débarrasser, chariot de service, chariot échelle</field>
+        </record>
+
+        <record id="family_chariot-a-plateau-avec-tiroir" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Chariot à plateau avec tiroir</field>
+        </record>
+
+        <record id="family_chariot-datelier" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Chariot d’atelier</field>
+        </record>
+
+        <record id="family_chariot-medicaux-distribution-des-medicaments-soin-pour-dossiers-medicaux" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Chariot médicaux : distribution des médicaments, soin, pour dossiers médicaux, </field>
+        </record>
+
+        <record id="family_couchette-plastique-empilable" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Couchette plastique empilable</field>
+        </record>
+
+        <record id="family_etabli-industriel-mobile" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Établi industriel / mobile</field>
+        </record>
+
+        <record id="family_etagere-casier-a-vin" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Étagère/casier à vin</field>
+        </record>
+
+        <record id="family_glorifieur-de-sol-comportant-un-plan-de-pose" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Glorifieur de sol comportant un plan de pose</field>
+        </record>
+
+        <record id="family_gondole-de-magasin" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Gondole de magasin</field>
+        </record>
+
+        <record id="family_ilot-central-de-presentation-fruits-et-legumes" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Îlot central de présentation fruits et légumes</field>
+        </record>
+
+        <record id="family_lits-a-barreaux-pour-creche" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Lits à barreaux pour crèche</field>
+        </record>
+
+        <record id="family_meuble-a-dessin" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Meuble à dessin</field>
+        </record>
+
+        <record id="family_meuble-de-bar" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Meuble de bar</field>
+        </record>
+
+        <record id="family_meuble-pour-mini-bar" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Meuble pour mini-bar</field>
+        </record>
+
+        <record id="family_paillasse-paillasse-de-laboratoire" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Paillasse, paillasse de laboratoire</field>
+        </record>
+
+        <record id="family_panneaux-en-liege-a-usage-professionnel-lycees-mairies-etc" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Panneaux en liège à usage professionnel (lycées, mairies, etc.)</field>
+        </record>
+
+        <record id="family_panneaux-rainures-pour-presentation-de-produits" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Panneaux rainurés pour présentation de produits</field>
+        </record>
+
+        <record id="family_porte-valise" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Porte valise</field>
+        </record>
+
+        <record id="family_presentoir-a-pain" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Présentoir à pain</field>
+        </record>
+
+        <record id="family_presentoir-de-sol" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Présentoir de sol</field>
+        </record>
+
+        <record id="family_pupitre-datelier" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Pupitre d’atelier</field>
+        </record>
+
+        <record id="family_pupitre-de-caisse" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Pupitre de caisse</field>
+        </record>
+
+        <record id="family_pupitre-de-conferencier" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Pupitre de conférencier</field>
+        </record>
+
+        <record id="family_rayonnage-pour-chambre-froide" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Rayonnage pour chambre froide</field>
+        </record>
+
+        <record id="family_rayonnage-tous-types-sauf-mention-explicite-dans-les-exclusions" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Rayonnage tous types (sauf mention explicite dans les exclusions)</field>
+        </record>
+
+        <record id="family_servante-datelier" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Servante d’atelier</field>
+        </record>
+
+        <record id="family_sortie-de-caisse-de-magasin" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Sortie de caisse de magasin</field>
+        </record>
+
+        <record id="family_stand-danimation-publicitaire" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Stand d’animation publicitaire</field>
+        </record>
+
+        <record id="family_table-de-litmassage" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Table de litmassage</field>
+        </record>
+
+        <record id="family_table-de-plonge" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Table de plonge</field>
+        </record>
+
+        <record id="family_table-scolaire-table-enfant" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Table scolaire, table enfant</field>
+        </record>
+
+        <record id="family_tableau-blanc-a-usage-professionnel" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Tableau blanc à usage professionnel</field>
+        </record>
+
+        <record id="family_totem-publicitaire-danimation-avec-tablette" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Totem publicitaire d’animation avec tablette</field>
+        </record>
+
+        <record id="family_vestiaire" model="family">
+            <field name="parent_id" ref="family_10-mobiliers-techniques-commerciaux-et-de-collectivite"/>
+            <field name="name">Vestiaire</field>
+        </record>
+
+        <record id="family_11-produits-rembourres-dassise-et-de-couchage" model="family">
+            <field name="parent_id" ref="family_familles-rep-dea"/>
+            <field name="name">11.Produits rembourrés d’assise et de couchage</field>
+        </record>
+
+        <record id="family_couette" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Couette</field>
+        </record>
+
+        <record id="family_coussin-tous-types" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Coussin :tous types,  </field>
+        </record>
+
+        <record id="family_coussin-dassise-ou-de-dossier" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Coussin d’assise ou de dossier</field>
+        </record>
+
+        <record id="family_coussins-pour-animaux" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Coussins pour animaux </field>
+        </record>
+
+        <record id="family_edredon" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Edredon</field>
+        </record>
+
+        <record id="family_oreiller" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Oreiller </field>
+        </record>
+
+        <record id="family_oreiller-de-voyage" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Oreiller de voyage </field>
+        </record>
+
+        <record id="family_oreiller-ergonomique" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Oreiller Ergonomique</field>
+        </record>
+
+        <record id="family_polochon" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Polochon</field>
+        </record>
+
+        <record id="family_sac-de-couchage" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Sac de couchage</field>
+        </record>
+
+        <record id="family_traversin" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Traversin</field>
+        </record>
+
+        <record id="family_surmatelas-non-litier" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Surmatelas non litier</field>
+        </record>
+
+        <record id="family_housse-rembourree-de-canape-ou-chaises" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Housse rembourrée de Canapé ou chaises </field>
+        </record>
+
+        <record id="family_tapis-d-eveil" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Tapis d'éveil</field>
+        </record>
+
+        <record id="family_turbulette" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Turbulette</field>
+        </record>
+
+        <record id="family_tour-de-lit-rembourre" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Tour de lit rembourré</field>
+        </record>
+
+        <record id="family_coussin-d-allaitement" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name">Coussin d'allaitement</field>
+        </record>
+
+        <record id="family_les-cale-nuques-et-produits-rembourres-de-confort-dans-le-transport-sont-exclus" model="family">
+            <field name="parent_id" ref="family_11-produits-rembourres-dassise-et-de-couchage"/>
+            <field name="name"> (les cale-nuques et produits rembourrés de confort dans le transport sont exclus)</field>
+        </record>
+
+        <record id="family_12-decoration-textile" model="family">
+            <field name="parent_id" ref="family_familles-rep-dea"/>
+            <field name="name">12.Décoration textile</field>
+        </record>
+
+        <record id="family_bande-d-accrochage" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Bande d'accrochage</field>
+        </record>
+
+        <record id="family_bandes-d-ancrage" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Bandes d'ancrage</field>
+        </record>
+
+        <record id="family_bouton-de-tringle" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Bouton de tringle</field>
+        </record>
+
+        <record id="family_carpette" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Carpette</field>
+        </record>
+
+        <record id="family_decorations-textiles-a-suspendre" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Décorations textiles à suspendre</field>
+        </record>
+
+        <record id="family_doublure-occultante-thermique" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Doublure occultante thermique</field>
+        </record>
+
+        <record id="family_fausse-peau-de-mouton" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Fausse peau de mouton</field>
+        </record>
+
+        <record id="family_guirlandes-decoratives-en-textile" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Guirlandes décoratives en textile</field>
+        </record>
+
+        <record id="family_macrame" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Macramé</field>
+        </record>
+
+        <record id="family_moquette-acoustique-amovible" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Moquette acoustique amovible</field>
+        </record>
+
+        <record id="family_moquette-evenementielle-d-allee" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Moquette événementielle d'allée</field>
+        </record>
+
+        <record id="family_moquette-evenementielle-de-stand" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Moquette événementielle de stand</field>
+        </record>
+
+        <record id="family_moquettes-amovibles-professionnelles" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Moquettes amovibles professionnelles</field>
+        </record>
+
+        <record id="family_paillasson-exterieur" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Paillasson exterieur</field>
+        </record>
+
+        <record id="family_paillasson-interieur" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Paillasson interieur </field>
+        </record>
+
+        <record id="family_peau-de-bete" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Peau de bête</field>
+        </record>
+
+        <record id="family_rideau-obscurcissant" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideau obscurcissant</field>
+        </record>
+
+        <record id="family_rideau-occultants" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideau occultants</field>
+        </record>
+
+        <record id="family_rideau-phonique" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideau phonique</field>
+        </record>
+
+        <record id="family_rideau-tamisant" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideau tamisant</field>
+        </record>
+
+        <record id="family_rideau-thermique" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideau thermique</field>
+        </record>
+
+        <record id="family_rideaux-a-nouettes" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideaux à nouettes </field>
+        </record>
+
+        <record id="family_rideaux-a-oeillet" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideaux à oeillet</field>
+        </record>
+
+        <record id="family_rideaux-a-pattes" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideaux à pattes </field>
+        </record>
+
+        <record id="family_rideaux-assombrissant" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideaux assombrissant</field>
+        </record>
+
+        <record id="family_rideaux-filet" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideaux filet</field>
+        </record>
+
+        <record id="family_rideaux-filtrant" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideaux filtrant </field>
+        </record>
+
+        <record id="family_rideaux-moustiquaires" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideaux moustiquaires</field>
+        </record>
+
+        <record id="family_rideaux-passe-tringle" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideaux passe tringle</field>
+        </record>
+
+        <record id="family_ruban-plisseur" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Ruban plisseur</field>
+        </record>
+
+        <record id="family_set-d-angle" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Set d'angle</field>
+        </record>
+
+        <record id="family_store-alveolaire" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Store Alvéolaire</field>
+        </record>
+
+        <record id="family_store-bateau" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Store Bateau</field>
+        </record>
+
+        <record id="family_store-californien" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Store Californien</field>
+        </record>
+
+        <record id="family_store-enrouleur" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Store enrouleur </field>
+        </record>
+
+        <record id="family_store-japonais" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Store japonais</field>
+        </record>
+
+        <record id="family_store-occultant" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Store occultant</field>
+        </record>
+
+        <record id="family_store-plisse" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Store plissé</field>
+        </record>
+
+        <record id="family_store-pour-fenetre-de-toit" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Store pour fenêtre de tôit</field>
+        </record>
+
+        <record id="family_store-venitien" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Store Vénitien</field>
+        </record>
+
+        <record id="family_structure-de-penderie-legere-en-tissu" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Structure de penderie (légère en tissu)</field>
+        </record>
+
+        <record id="family_support-de-fixation" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Support de fixation</field>
+        </record>
+
+        <record id="family_tapis-a-frange" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis à frange</field>
+        </record>
+
+        <record id="family_tapis-a-frange-en-laine" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis à frange en laine</field>
+        </record>
+
+        <record id="family_tapis-a-poils-courts" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis à poils courts</field>
+        </record>
+
+        <record id="family_tapis-a-poils-longs" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis à poils longs</field>
+        </record>
+
+        <record id="family_tapis-anti-derapant" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis anti-dérapant</field>
+        </record>
+
+        <record id="family_tapis-anti-fatigue" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis anti-fatigue</field>
+        </record>
+
+        <record id="family_tapis-antipoussiere" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis antipoussière</field>
+        </record>
+
+        <record id="family_tapis-au-point-noue" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis au point noué </field>
+        </record>
+
+        <record id="family_tapis-axminster" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis axminster</field>
+        </record>
+
+        <record id="family_tapis-de-cuisine" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis de cuisine</field>
+        </record>
+
+        <record id="family_tapis-de-descente-de-lit" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis de descente de lit</field>
+        </record>
+
+        <record id="family_tapis-de-proprete" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">tapis de propreté</field>
+        </record>
+
+        <record id="family_tapis-d-entree" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis d'entrée</field>
+        </record>
+
+        <record id="family_tapis-d-escalier" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis d'escalier</field>
+        </record>
+
+        <record id="family_tapis-en-jute" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis en jute</field>
+        </record>
+
+        <record id="family_tapis-imitation-fourrure" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis imitation fourrure</field>
+        </record>
+
+        <record id="family_tapis-mural" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis mural</field>
+        </record>
+
+        <record id="family_tapis-poils-hauts" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis poils hauts</field>
+        </record>
+
+        <record id="family_tapis-poils-ras" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis poils ras</field>
+        </record>
+
+        <record id="family_tapis-rond" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis rond</field>
+        </record>
+
+        <record id="family_tapis-sisal" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis sisal</field>
+        </record>
+
+        <record id="family_tapis-tisse-a-plat" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis tissé à plat </field>
+        </record>
+
+        <record id="family_tapis-tresse" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis tressé</field>
+        </record>
+
+        <record id="family_thibaude" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Thibaude</field>
+        </record>
+
+        <record id="family_tissage-mural-macrame" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tissage mural macramé</field>
+        </record>
+
+        <record id="family_tissus-muraux" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tissus muraux</field>
+        </record>
+
+        <record id="family_toiles-tendues" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Toiles tendues</field>
+        </record>
+
+        <record id="family_tour-de-lit" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tour de lit</field>
+        </record>
+
+        <record id="family_tringle-a-habits-a-penderie" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name"> Tringle à habits/ à penderie</field>
+        </record>
+
+        <record id="family_tringle-a-rideau-a-composer" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tringle à rideau à composer</field>
+        </record>
+
+        <record id="family_tringle-a-rideau-double" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tringle à rideau double</field>
+        </record>
+
+        <record id="family_tringle-a-rideau-extensible" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tringle à rideau extensible</field>
+        </record>
+
+        <record id="family_tringle-a-rideau-pivotante" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tringle à rideau pivotante</field>
+        </record>
+
+        <record id="family_tringle-a-rideau-simple" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tringle à rideau simple</field>
+        </record>
+
+        <record id="family_voilage-tamisant" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Voilage tamisant</field>
+        </record>
+
+        <record id="family_voilage-transparent" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Voilage transparent</field>
+        </record>
+
+        <record id="family_voile-d-ombrage" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Voile d'ombrage</field>
+        </record>
+
+        <record id="family_rideau-de-douche" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideau de douche</field>
+        </record>
+
+        <record id="family_rideau-de-dressing" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Rideau de dressing</field>
+        </record>
+
+        <record id="family_embrasse-a-rideaux-accessoire-permettant-de-garder-les-rideaux-ouverts" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Embrasse à rideaux (accessoire permettant de garder les rideaux ouverts)</field>
+        </record>
+
+        <record id="family_tapis-en-fibres-synthetiques-nylon-polyamide-pvc-polyester-polypropylene" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis en fibres synthétiques : nylon, polyamide, PVC, polyester, polypropylène</field>
+        </record>
+
+        <record id="family_tapis-en-fibres-naturelles-vegetale-ou-animale-coco-coton-jute" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis en fibres naturelles : végétale ou animale (coco, coton, jute…)</field>
+        </record>
+
+        <record id="family_tapis-en-fibres-mixtes-si-presence-de-fibres-textiles-naturelles-ou-synthetiques" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tapis en fibres mixtes si présence de fibres textiles naturelles ou synthétiques</field>
+        </record>
+
+        <record id="family_anti-derapant-pour-tapis-en-tissu" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Anti dérapant pour tapis en tissu</field>
+        </record>
+
+        <record id="family_tableau-decoratif-avec-chassis" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Tableau décoratif avec châssis</field>
+        </record>
+
+        <record id="family_kakemono" model="family">
+            <field name="parent_id" ref="family_12-decoration-textile"/>
+            <field name="name">Kakémono</field>
+        </record>
+
+
+    </data>
+</odoo>

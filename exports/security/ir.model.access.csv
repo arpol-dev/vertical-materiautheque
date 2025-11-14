@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+exports.access_sale_reporting_xlsx,access_sale_reporting_xlsx,exports.model_sale_reporting_xlsx,base.group_user,1,1,1,1
+exports.access_recept_reporting_xlsx,access_recept_reporting_xlsx,exports.model_recept_reporting_xlsx,base.group_user,1,1,1,1
+exports.access_recept_tracking_reporting_xlsx,access_recept_tracking_reporting_xlsx,exports.model_recept_tracking_reporting_xlsx,base.group_user,1,1,1,1
+exports.access_sale_by_category_reporting_xlsx,access_sale_by_category_reporting_xlsx,exports.model_sale_by_category_reporting_xlsx,base.group_user,1,1,1,1

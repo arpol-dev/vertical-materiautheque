@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <template id="report_picking_operations_document_inherit"
+            inherit_id="stock.report_picking">
+    <xpath expr="//table/thead/tr" position="inside">
+      <th name="th_weight">
+        <strong>
+        Poids (kg)
+        </strong>
+      </th>
+    </xpath>
+
+    <xpath expr="//table/thead/tr/th[@name='th_to']" position="replace"/>
+
+    <xpath expr="//table/tbody/tr" position="inside">
+      <td class="text-center">
+        <span t-esc="(ml.move_id.product_id.weight) * (ml.move_id.product_uom_qty)"/>
+      </td>
+    </xpath>
+
+    <xpath expr="//table/tbody/tr/td[.//span[@t-field='ml.location_dest_id']]" position="replace"/>
+  </template>
+</odoo>

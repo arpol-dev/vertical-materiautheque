@@ -1,0 +1,9 @@
+<odoo>
+    <data>
+        <menuitem 
+            id="export_reporting_menu" 
+            sequence="90"
+            name="Exports"
+        />
+    </data>
+</odoo>

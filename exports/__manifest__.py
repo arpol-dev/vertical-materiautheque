@@ -1,0 +1,35 @@
+{
+    "name": "Exports",
+    "summary": """Add an mnk_origin field to Stock Picking""",
+    "version": "17.0.1.1.0",
+    "license": "AGPL-3",
+    "author": "Hashbang",
+    "website": "https://gitlab.com/hashbangfr/mineka",
+    "maintainers": ["arthru"],
+    "depends": [
+        "stock",
+        "report_xlsx",
+        "reuse_product",
+        "website_sale",
+    ],
+    "data": [
+        "security/ir.model.access.csv",
+        "views/menu.xml",
+        "views/product_template.xml",
+        "wizards/sale_reporting_xlsx.xml",
+        "wizards/recept_reporting_xlsx.xml",
+        "wizards/recept_tracking_reporting_xlsx.xml",
+        "wizards/sale_by_category_reporting_xlsx.xml",
+        "reports/sale_reporting_xlsx.xml",
+        "reports/recept_reporting_xlsx.xml",
+        "reports/recept_tracking_reporting_xlsx.xml",
+        "reports/sale_by_category_reporting_xlsx.xml",
+    ],
+    "demo": [],
+    "development_status": "Beta",
+    "external_dependencies": {
+        "python": [
+            "openupgradelib",
+        ],
+    },
+}

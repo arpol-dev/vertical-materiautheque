@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <record id="view_product_category_weight_tree" model="ir.ui.view">
+    <field name="name">product.category.weight.tree</field>
+    <field name="model">product.category</field>
+    <field name="arch" type="xml">
+      <tree string="Poids par Catégorie">
+        <field name="name" string="Catégorie"/>
+        <field name="total_weight" string="Poids total (kg)"/>
+      </tree>
+    </field>
+  </record>
+
+  <record id="action_product_category_weight" model="ir.actions.act_window">
+    <field name="name">Poids par Catégorie</field>
+    <field name="res_model">product.category</field>
+    <field name="view_mode">tree,form</field>
+    <field name="view_id" ref="weight_by_category.view_product_category_weight_tree"/>
+    <field name="domain">[]</field>
+    <field name="help" type="html">
+      <p class="o_view_nocontent_smiling_face">
+        Aucune catégorie à afficher.
+      </p>
+      <p>
+        La liste des poids par catégorie s'affichera ici.
+      </p>
+    </field>
+  </record>
+
+  <menuitem id="menu_product_category_weight_report"
+            name="Poids par Catégorie"
+            parent="stock.menu_warehouse_report"
+            action="action_product_category_weight"
+            sequence="10"/>
+</odoo>

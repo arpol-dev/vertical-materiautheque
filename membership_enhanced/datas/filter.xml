@@ -1,0 +1,10 @@
+<odoo>
+    <record model="ir.filters" id="filters_membership_start_today_and_group_by_categ">
+        <field name="name">Membre depuis aujourd'hui et regroupé par catégorie</field>
+        <field name="action_id" ref="membership.action_membership_members"/>
+        <field name="model_id">res.partner</field>
+        <field name="domain">[("membership_state", "in", ["invoiced", "paid", "free"]), ("membership_start", "=", context_today().strftime("%Y-%m-%d"))]</field>
+        <field name="context">{'group_by': ['membership_category_ids']}</field>
+        <field name="is_default" eval="0"/>
+    </record>
+</odoo>

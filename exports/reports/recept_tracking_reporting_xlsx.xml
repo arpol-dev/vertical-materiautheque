@@ -1,0 +1,9 @@
+<odoo>
+    <record id="recept_tracking_reporting_xlsx" model="ir.actions.report">
+        <field name="name">recept tracking reporting</field>
+        <field name="model">recept.tracking.reporting.xlsx</field>
+        <field name="report_type">xlsx</field>
+        <field name="report_name">exports.recept_tracking_reporting_xlsx</field>
+        <field name="report_file">recept tracking</field>
+    </record>
+</odoo>

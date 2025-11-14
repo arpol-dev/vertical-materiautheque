@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="product_product_reuse_tab" model="ir.ui.view">
+        <field name="name">product.product.form (in reuse_product)</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Réemploi">
+                    <group string="Infos déchet">
+                        <field name="kind" />
+                        <field name="waste_typology" />
+                        <field name="inert" />
+                        <field name="made_of" />
+                        <field name="family" />
+                    </group>
+                    <group string="Vente">
+                        <field name="estimated_age" />
+                        <field name="qualification" />
+                    </group>
+                    <group string="Provenance">
+                        <field name="reuse_origin" />
+                        <field name="reuse_partner" />
+                    </group>
+                </page>
+            </xpath>
+            <xpath expr="//div[@name='weight']" position="after">
+                <field name="weight_method" />
+            </xpath>
+        </field>
+    </record>
+</odoo>

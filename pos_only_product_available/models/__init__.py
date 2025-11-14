@@ -1,0 +1,1 @@
+from .pos_product_filter import PosConfig

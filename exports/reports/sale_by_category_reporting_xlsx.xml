@@ -1,0 +1,9 @@
+<odoo>
+    <record id="sale_by_category_reporting_xlsx" model="ir.actions.report">
+        <field name="name">sale by category reporting</field>
+        <field name="model">sale.by.category.reporting.xlsx</field>
+        <field name="report_type">xlsx</field>
+        <field name="report_name">exports.sale_by_category_reporting_xlsx</field>
+        <field name="report_file">sale.by.category</field>
+    </record>
+</odoo>
