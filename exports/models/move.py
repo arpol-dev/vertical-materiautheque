@@ -17,5 +17,8 @@ class StockMove(models.Model):
             elif move.product_uom.category_id == unit:
                 quantity = move.product_uom_qty / move.product_uom.factor
                 res.append(quantity * move.product_id.weight)
+            else:
+                quantity = move.product_uom_qty
+                res.append(quantity * move.product_id.weight)
 
         return round(sum(res), 2)

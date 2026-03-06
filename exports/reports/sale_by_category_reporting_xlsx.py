@@ -46,6 +46,8 @@ class SaleByCategoryXlsx(models.AbstractModel):
         ):
             index += 1
             order, categ, public_categs = key
+            if len(categ) > 1:
+                categ = categ[0]
 
             parent_categs = ', '.join([
                 PublicCateg.browse(int(x.split('/')[0]))[0].name
