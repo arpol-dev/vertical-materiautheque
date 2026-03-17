@@ -24,6 +24,7 @@ class ProductTemplate(models.Model):
         [
             ("reemploi", "Réemploi"),
             ("neuf", "Neuf"),
+            ("surplus_rebus", "surplus / rebus")
         ],
         string="Kind",
     )
