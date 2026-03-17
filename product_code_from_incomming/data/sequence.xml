@@ -1,0 +1,77 @@
+<odoo>
+    <record id="sequence_product_template_code" model="ir.sequence">
+        <field name="name">Calcul des reférences produits</field>
+        <field name="code">product.template.internal</field>
+        <field name="prefix">%(y)s%(month)s%(day)sTRIGRAM</field>
+        <field name="padding">3</field>
+        <field name="number_next">1</field>
+        <field name="number_increment">1</field>
+        <field name="use_date_range" eval="True" />
+    </record>
+    <record id="sequence_product_template_code_2025" model="ir.sequence.date_range">
+        <field name="sequence_id" ref="sequence_product_template_code"/>
+        <field name="date_from">2025-01-01</field>
+        <field name="date_to">2025-12-31</field>
+        <field name="number_next">1</field>
+    </record>
+    <record id="sequence_product_template_code_2026" model="ir.sequence.date_range">
+        <field name="sequence_id" ref="sequence_product_template_code"/>
+        <field name="date_from">2026-01-01</field>
+        <field name="date_to">2026-12-31</field>
+        <field name="number_next">1</field>
+    </record>
+    <record id="sequence_product_template_code_2027" model="ir.sequence.date_range">
+        <field name="sequence_id" ref="sequence_product_template_code"/>
+        <field name="date_from">2027-01-01</field>
+        <field name="date_to">2027-12-31</field>
+        <field name="number_next">1</field>
+    </record>
+    <record id="sequence_product_template_code_2028" model="ir.sequence.date_range">
+        <field name="sequence_id" ref="sequence_product_template_code"/>
+        <field name="date_from">2028-01-01</field>
+        <field name="date_to">2028-12-31</field>
+        <field name="number_next">1</field>
+    </record>
+    <record id="sequence_product_template_code_2029" model="ir.sequence.date_range">
+        <field name="sequence_id" ref="sequence_product_template_code"/>
+        <field name="date_from">2029-01-01</field>
+        <field name="date_to">2029-12-31</field>
+        <field name="number_next">1</field>
+    </record>
+    <record id="sequence_product_template_code_2030" model="ir.sequence.date_range">
+        <field name="sequence_id" ref="sequence_product_template_code"/>
+        <field name="date_from">2030-01-01</field>
+        <field name="date_to">2030-12-31</field>
+        <field name="number_next">1</field>
+    </record>
+    <record id="sequence_product_template_code_2031" model="ir.sequence.date_range">
+        <field name="sequence_id" ref="sequence_product_template_code"/>
+        <field name="date_from">2031-01-01</field>
+        <field name="date_to">2031-12-31</field>
+        <field name="number_next">1</field>
+    </record>
+    <record id="sequence_product_template_code_2032" model="ir.sequence.date_range">
+        <field name="sequence_id" ref="sequence_product_template_code"/>
+        <field name="date_from">2032-01-01</field>
+        <field name="date_to">2032-12-31</field>
+        <field name="number_next">1</field>
+    </record>
+    <record id="sequence_product_template_code_2033" model="ir.sequence.date_range">
+        <field name="sequence_id" ref="sequence_product_template_code"/>
+        <field name="date_from">2033-01-01</field>
+        <field name="date_to">2033-12-31</field>
+        <field name="number_next">1</field>
+    </record>
+    <record id="sequence_product_template_code_2034" model="ir.sequence.date_range">
+        <field name="sequence_id" ref="sequence_product_template_code"/>
+        <field name="date_from">2034-01-01</field>
+        <field name="date_to">2034-12-31</field>
+        <field name="number_next">1</field>
+    </record>
+    <record id="sequence_product_template_code_2035" model="ir.sequence.date_range">
+        <field name="sequence_id" ref="sequence_product_template_code"/>
+        <field name="date_from">2035-01-01</field>
+        <field name="date_to">2035-12-31</field>
+        <field name="number_next">1</field>
+    </record>
+</odoo>
