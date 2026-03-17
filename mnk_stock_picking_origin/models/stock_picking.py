@@ -18,6 +18,9 @@ class StockPicking(models.Model):
             ("Chute de production", "Chute de production"),
             ("Emballage", "Emballage"),
             ("Fin de chantier", "Fin de chantier"),
+            ("Collectivités", "Collectivités"),
+            ("Professionnels", "Professionnels"),
+            ("Particuliers", "Particuliers"),
         ],
         string="Provenance",
     )
