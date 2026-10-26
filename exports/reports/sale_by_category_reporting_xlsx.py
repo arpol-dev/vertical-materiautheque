@@ -1,4 +1,5 @@
-from odoo import models
+from odoo import _, models
+from odoo.exceptions import UserError
 from .base import format_date
 from itertools import groupby
 
@@ -9,7 +10,14 @@ class SaleByCategoryXlsx(models.AbstractModel):
     _description = "Sale Report Xlsx by category"
 
     def generate_xlsx_report(self, workbook, data, wizard):
+        if 'pos.order.line' not in self.env:
+            raise UserError(_(
+                "This export reads Point of Sale orders: the Point of Sale "
+                "application must be installed."))
+
         PublicCateg = self.env['product.public.category']
+        has_membership_categ = (
+            'membership_category_ids' in self.env['res.partner']._fields)
         sheet = workbook.add_worksheet("Formulaire")
 
         sheet.set_column('A:L', 20)
@@ -61,15 +69,18 @@ class SaleByCategoryXlsx(models.AbstractModel):
 
             sheet.write_string(index, 0, ', '.join(
                 partner.membership_category_ids.mapped('name'))
+                if has_membership_categ else ''
             )
-            sheet.write_string(index, 1, partner.name)
+            sheet.write_string(index, 1, partner.name or '')
             sheet.write_string(index, 2, order.name)
             sheet.write_string(index, 3, format_date(order.date_order))
             sheet.write_string(index, 4, categ.name or '')
             sheet.write_string(index, 5, parent_categs)
             sheet.write_string(
                 index, 6, ', '.join(public_categs.mapped('name')))
-            sheet.write_string(index, 7, order.payment_methods)
+            sheet.write_string(
+                index, 7,
+                ', '.join(order.payment_ids.mapped('payment_method_id.name')))
             subtotal = sum(grouped_line.mapped('price_subtotal_incl'))
             sheet.write_number(index, 8, subtotal)
 

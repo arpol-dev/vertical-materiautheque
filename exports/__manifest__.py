@@ -1,7 +1,7 @@
 {
     "name": "Exports",
-    "summary": """Add an mnk_origin field to Stock Picking""",
-    "version": "17.0.1.1.0",
+    "summary": """Eco-organism and collection tracking XLSX exports""",
+    "version": "19.0.1.0.0",
     "license": "AGPL-3",
     "author": "Hashbang",
     "website": "https://gitlab.com/hashbangfr/mineka",
@@ -26,10 +26,5 @@
         "reports/sale_by_category_reporting_xlsx.xml",
     ],
     "demo": [],
-    "development_status": "Beta",
-    "external_dependencies": {
-        "python": [
-            "openupgradelib",
-        ],
-    },
+    "development_status": "Beta"
 }

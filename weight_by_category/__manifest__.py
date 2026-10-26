@@ -1,6 +1,6 @@
 {
     "name": "Weight by category list",
-    "version": "1.0",
+    "version": "19.0.1.0.0",
     "summary": "Vue affichant le poids total en stock par catégorie de produit",
     "category": "Inventory",
     "license": "AGPL-3",

@@ -1,6 +1,6 @@
 {
     "name": "Stock receipt defaults",
-    "version": "1.0",
+    "version": "19.0.1.0.0",
     "summary": "module donnant des valeurs par defaut aux attributs d'un produit quand créé depuis une réception",
     "category": "Inventory",
     "license": "AGPL-3",

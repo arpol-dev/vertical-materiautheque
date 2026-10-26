@@ -1,7 +1,7 @@
 {
     "name": "Logistics Dashboard Extension",
-    "version": "1.0",
-    "summary": "Ajoute 'Valeur de vente' au dashboard inventaire",
+    "version": "19.0.1.0.0",
+    "summary": "Ajoute 'Valeur de vente' au tableau de bord Warehouse Metrics",
     "category": "Dashboard",
     "depends": [
         "spreadsheet_dashboard_stock_account", 

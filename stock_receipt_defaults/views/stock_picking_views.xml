@@ -5,7 +5,8 @@
     <field name="model">stock.picking</field>
     <field name="inherit_id" ref="stock.view_picking_form"/>
     <field name="arch" type="xml">
-      <xpath expr="//field[@name='move_ids_without_package']" position="attributes">
+      <!-- Core 19.0 context of move_ids, plus the reuse defaults -->
+      <xpath expr="//field[@name='move_ids']" position="attributes">
         <attribute name="context">
           {
             'default_company_id': company_id,
@@ -19,16 +20,17 @@
             'default_location_id': location_id,
             'default_location_dest_id': location_dest_id,
             'default_partner_id': partner_id,
+            'picking_state': state,
             'default_reuse_origin': mnk_origin,
             'default_reuse_partner': partner_id,
-        }
+          }
         </attribute>
       </xpath>
 
-      <xpath expr="//field[@name='product_id']" position="attributes">
+      <xpath expr="//field[@name='move_ids']//field[@name='product_id']" position="attributes">
         <attribute name="context">
             {
-                'default_detailed_type': 'product',
+                'default_is_storable': True,
                 'default_reuse_origin': parent.mnk_origin,
                 'default_reuse_partner': parent.partner_id,
             }

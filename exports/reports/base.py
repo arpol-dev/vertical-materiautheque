@@ -89,15 +89,11 @@ class AbstractEcoOrganismeXlsx(models.AbstractModel):
         start_date = format_date(wizard.start_date)
         end_date = format_date(wizard.end_date)
         period = f'{start_date} au {end_date}'
-        weight_methods = kinds = None
+        template_fields = self.env['product.template']._fields
+        kinds = dict(template_fields['kind']._description_selection(self.env))
+        weight_methods = dict(
+            template_fields['weight_method']._description_selection(self.env))
         for index, move in enumerate(moves):
-            if kinds is None:
-                kinds = dict(move.product_id.__class__.kind.selection(self))
-
-            if weight_methods is None:
-                weight_methods = dict(
-                    move.product_id.__class__.weight_method.selection(self))
-
             sheet.set_row(index + 3, 90)
             sheet.write_string(index + 3, 0, period, cell_format)
             sheet.write_string(index + 3, 1, type_declaration, cell_format)
@@ -130,9 +126,7 @@ class AbstractEcoOrganismeXlsx(models.AbstractModel):
             )
             sheet.write_string(
                 index + 3, 9,
-                move.product_id.reuse_partner
-                and move.product_id.reuse_partner.siret
-                or '',
+                move.product_id.reuse_partner.company_registry or '',
                 cell_format
             )
             sheet.write_string(

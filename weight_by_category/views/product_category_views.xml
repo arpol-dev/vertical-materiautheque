@@ -4,17 +4,17 @@
     <field name="name">product.category.weight.tree</field>
     <field name="model">product.category</field>
     <field name="arch" type="xml">
-      <tree string="Poids par Catégorie">
+      <list string="Poids par Catégorie">
         <field name="name" string="Catégorie"/>
         <field name="total_weight" string="Poids total (kg)"/>
-      </tree>
+      </list>
     </field>
   </record>
 
   <record id="action_product_category_weight" model="ir.actions.act_window">
     <field name="name">Poids par Catégorie</field>
     <field name="res_model">product.category</field>
-    <field name="view_mode">tree,form</field>
+    <field name="view_mode">list,form</field>
     <field name="view_id" ref="weight_by_category.view_product_category_weight_tree"/>
     <field name="domain">[]</field>
     <field name="help" type="html">

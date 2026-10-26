@@ -1,23 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <odoo>
+  <!--
+    19.0: stock.report_picking prints one row per move (and, when a move has
+    several or tracked move lines, one sub-row per move line). The weight is
+    printed on the move row; sub-rows get an empty cell to keep the columns
+    aligned. The "To" column is removed by disabling it at its source.
+  -->
   <template id="report_picking_operations_document_inherit"
             inherit_id="stock.report_picking">
-    <xpath expr="//table/thead/tr" position="inside">
-      <th name="th_weight">
-        <strong>
-        Poids (kg)
-        </strong>
+    <xpath expr="//table[hasclass('o_main_table')]/t[@t-set='to_col_exists']" position="attributes">
+      <attribute name="t-value">False</attribute>
+    </xpath>
+
+    <xpath expr="//table[hasclass('o_main_table')]/thead/tr" position="inside">
+      <th name="th_weight" class="text-end">
+        <strong>Poids (kg)</strong>
       </th>
     </xpath>
 
-    <xpath expr="//table/thead/tr/th[@name='th_to']" position="replace"/>
-
-    <xpath expr="//table/tbody/tr" position="inside">
-      <td class="text-center">
-        <span t-esc="(ml.move_id.product_id.weight) * (ml.move_id.product_uom_qty)"/>
+    <xpath expr="//table[hasclass('o_main_table')]/tbody/t/tr" position="inside">
+      <td class="text-end">
+        <span t-out="format_number(move.product_id.weight * move.product_uom_qty)"/>
       </td>
     </xpath>
 
-    <xpath expr="//table/tbody/tr/td[.//span[@t-field='ml.location_dest_id']]" position="replace"/>
+    <xpath expr="//table[hasclass('o_main_table')]/tbody/t/t/tr" position="inside">
+      <td/>
+    </xpath>
   </template>
 </odoo>

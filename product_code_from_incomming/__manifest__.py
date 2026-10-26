@@ -1,6 +1,6 @@
 {
     "name": "update_default_code",
-    "version": "1.0",
+    "version": "19.0.1.0.0",
     "summary": "Default code créé depuis les receptions",
     "category": "Inventory",
     "license": "AGPL-3",

@@ -9,8 +9,4 @@ class EcoOrganismeReportingXlsx(models.AbstractModel):
     end_date = fields.Date()
 
     def export_reporting_xlsx(self):
-        action = self.get_report_action().read()[0]
-        action['context'] = {
-            'active_ids': self._ids,
-        }
-        return action
+        return self.get_report_action().report_action(self)

@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
-    <record id="spreadsheet_dashboard_stock_account.spreadsheet_dashboard_inventory_on_hand" model="spreadsheet.dashboard">
-        <field name="name">Inventory On Hand</field>
-        <field name="spreadsheet_binary_data" type="base64" file="logistics_dashboard/data/files/inventory_on_hand_dashboard_custom.json"/>
-        <field name="dashboard_group_id" ref="spreadsheet_dashboard.spreadsheet_dashboard_group_logistics"/>
-        <field name="group_ids" eval="[Command.link(ref('stock.group_stock_manager'))]"/>
-        <field name="sequence">300</field>
+    <!--
+        17.0 overrode "Inventory On Hand"; since 18.0 this dashboard is
+        "Warehouse Metrics" (spreadsheet_dashboard_warehouse_metrics).
+        The JSON is the core one plus a "Valeur de vente" scorecard, generated
+        by data/files/build_dashboard.py.
+    -->
+    <record id="spreadsheet_dashboard_stock_account.spreadsheet_dashboard_warehouse_metrics" model="spreadsheet.dashboard">
+        <field name="spreadsheet_binary_data" type="base64" file="logistics_dashboard/data/files/warehouse_metrics_dashboard_custom.json"/>
     </record>
 </odoo>
