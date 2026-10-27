@@ -9,4 +9,5 @@ class EcoOrganismeReportingXlsx(models.AbstractModel):
     end_date = fields.Date()
 
     def export_reporting_xlsx(self):
-        return self.get_report_action().report_action(self)
+        # config=False: XLSX exports do not depend on the company document layout
+        return self.get_report_action().report_action(self, config=False)
