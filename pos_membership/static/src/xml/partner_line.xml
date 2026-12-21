@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+    Copyright (C) 2022-Today GRAP (http://www.grap.coop)
+    @author Sylvain LE GAL (https://twitter.com/legalsylvain)
+    License AGPL-3 - See http://www.gnu.org/licenses/agpl-3.0.html
+-->
+<templates id="template" xml:space="preserve">
+    <t t-name="pos_membership.PartnerLine" t-inherit="point_of_sale.PartnerLine" t-inherit-mode="extension">
+        <!-- Écran étroit : affichage en carte -->
+        <xpath expr="//div[hasclass('partner-line-email')]" position="after">
+            <t t-call="pos_membership.PartnerMembershipInfo"/>
+        </xpath>
+        <!-- Écran large : affichage en tableau (plus d'en-tête de colonnes depuis la 18.0) -->
+        <xpath expr="//td[hasclass('partner-line-email')]" position="after">
+            <td class="partner-line-membership align-middle">
+                <t t-call="pos_membership.PartnerMembershipInfo"/>
+            </td>
+        </xpath>
+    </t>
+
+    <t t-name="pos_membership.PartnerMembershipInfo">
+        <span t-if="props.partner.membership_state and props.partner.membership_state != 'none'" class="membership-state-tag">
+            <t t-esc="props.partner.membership_state_text"/>
+            <div t-if="membershipDateFormatted">
+                <span>End adhesion: </span>
+                <t t-esc="membershipDateFormatted"/>
+            </div>
+        </span>
+        <div t-if="props.partner.membership_category_names" class="membership-categories small">
+            <t t-esc="props.partner.membership_category_names"/>
+        </div>
+    </t>
+</templates>

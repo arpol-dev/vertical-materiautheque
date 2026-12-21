@@ -1,0 +1,89 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* pos_membership
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 17:39+0000\n"
+"PO-Revision-Date: 2026-12-21 17:39+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: pos_membership
+#: model:ir.model,name:pos_membership.model_res_partner
+msgid "Contact"
+msgstr "Contact"
+
+#. module: pos_membership
+#: model:ir.model,website_form_label:pos_membership.model_res_partner
+msgid "Create a Customer"
+msgstr "Créer un client"
+
+#. module: pos_membership
+#: model:ir.model.fields,field_description:pos_membership.field_product_template__display_name
+#: model:ir.model.fields,field_description:pos_membership.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: pos_membership
+#. odoo-javascript
+#: code:addons/pos_membership/static/src/xml/partner_line.xml:0
+msgid "End adhesion:"
+msgstr "Fin d'adhésion :"
+
+#. module: pos_membership
+#: model:ir.model.fields,field_description:pos_membership.field_product_template__id
+#: model:ir.model.fields,field_description:pos_membership.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: pos_membership
+#. odoo-javascript
+#: code:addons/pos_membership/static/src/js/order_payment_validation.js:0
+msgid "Invoice Required"
+msgstr "Facture requise"
+
+#. module: pos_membership
+#: model:ir.model.fields,field_description:pos_membership.field_res_partner__membership_category_names
+#: model:ir.model.fields,field_description:pos_membership.field_res_users__membership_category_names
+msgid "Membership Category Names"
+msgstr "Noms des catégories d'adhésion"
+
+#. module: pos_membership
+#: model:ir.model.fields,field_description:pos_membership.field_res_partner__membership_state_text
+#: model:ir.model.fields,field_description:pos_membership.field_res_users__membership_state_text
+msgid "Membership State Text"
+msgstr "Libellé de l'état d'adhésion"
+
+#. module: pos_membership
+#: model:ir.model,name:pos_membership.model_product_template
+msgid "Product"
+msgstr "Produit"
+
+#. module: pos_membership
+#: model:ir.model.fields,help:pos_membership.field_res_partner__membership_state_text
+#: model:ir.model.fields,help:pos_membership.field_res_users__membership_state_text
+msgid ""
+"Technical field used to display the label of the field 'membership_state' in"
+" the Front End Point of sale UI"
+msgstr "Champ technique utilisé pour afficher le libellé du champ « membership_state » dans l'interface du point de vente"
+
+#. module: pos_membership
+#: model:ir.model.fields,help:pos_membership.field_res_partner__membership_category_names
+#: model:ir.model.fields,help:pos_membership.field_res_users__membership_category_names
+msgid ""
+"Technical field used to display the membership category names for partner in"
+" Front End Point of sale UI"
+msgstr "Champ technique utilisé pour afficher les catégories d'adhésion du contact dans l'interface du point de vente"
+
+#. module: pos_membership
+#. odoo-javascript
+#: code:addons/pos_membership/static/src/js/order_payment_validation.js:0
+msgid "You should create an invoice if you sell membership products."
+msgstr "Vous devez créer une facture si vous vendez des articles d'adhésion."
